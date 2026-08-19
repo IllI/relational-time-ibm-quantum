@@ -1,0 +1,59 @@
+{
+ "bound": 0.5000000000000001,
+ "settings": [
+  {
+   "nu": 0.65,
+   "F_A": 0.5462566843312044,
+   "F_B": 0.5364693264544099,
+   "clears_A": true,
+   "clears_B": true,
+   "both": true,
+   "V_foreign_hist": 0.7086669331362133,
+   "V_foreign_mimic": 0.7586621448312808,
+   "gate5_tvd": 0.032638888888888884,
+   "exact_F": 0.5795004698905305,
+   "exact_V_foreign": 0.792312231132079
+  },
+  {
+   "nu": 0.7,
+   "F_A": 0.4928695323669203,
+   "F_B": 0.4860888980284296,
+   "clears_A": false,
+   "clears_B": false,
+   "both": false,
+   "V_foreign_hist": 0.7712589057800586,
+   "V_foreign_mimic": 0.7972078868450193,
+   "gate5_tvd": 0.02672222222222226,
+   "exact_F": 0.5285220933332136,
+   "exact_V_foreign": 0.8438477730004397
+  },
+  {
+   "nu": 0.75,
+   "F_A": 0.44252832393364544,
+   "F_B": 0.45017652823651233,
+   "clears_A": false,
+   "clears_B": false,
+   "both": false,
+   "V_foreign_hist": 0.8158435007645963,
+   "V_foreign_mimic": 0.8618441816391459,
+   "gate5_tvd": 0.044986111111111095,
+   "exact_F": 0.47795336853422593,
+   "exact_V_foreign": 0.8894118228319621
+  }
+ ],
+ "job_ids": [
+  "da2eb861vhnc73fiiqc0"
+ ],
+ "backend": "ibm_marrakesh",
+ "shots": 2000,
+ "gates": {
+  "1_non_vacuity": false,
+  "3_both_certified_window": true,
+  "4_crossover_located": true,
+  "5_mimic_reproduces": true
+ },
+ "both_certified_nus": [
+  0.65
+ ],
+ "all_gates_pass": false
+}
