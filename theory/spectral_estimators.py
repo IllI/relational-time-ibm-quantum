@@ -99,7 +99,7 @@ def amplitudes(s, lines, dt):
     return a, resid
 
 
-GAMMA_FLOOR = -0.2      # see below; NOT zero, and the reason matters
+GAMMA_FLOOR = None      # relative by default; see below, and NOT zero
 MODEL_ORDER = 3         # over-model by one, keep the two strongest
 
 
@@ -124,6 +124,13 @@ def fit(s, dt, order=MODEL_ORDER, method="esprit", gamma_floor=GAMMA_FLOOR,
     """
     f = {"esprit": esprit, "matrix_pencil": matrix_pencil, "prony": prony}[method]
     lines, sv = f(s, dt, order)
+    if gamma_floor is None:
+        # RELATIVE to the window, because gamma carries units. A fixed -0.2 is
+        # sensible when the window is ~8 (the coupled ladder) and absurd when
+        # dt is 850 ns and gamma runs to 1e4 (the idle arm), where it rejected
+        # every pole and left the null undefined. -3/window allows the estimate
+        # to scatter negative by up to e^3 of growth across the record.
+        gamma_floor = -3.0 / max(len(s) * dt, 1e-30)
     lines = [(w, g) for w, g in lines if w > 1e-9 and g > gamma_floor]
     if not lines:
         return [], 1.0, sv
