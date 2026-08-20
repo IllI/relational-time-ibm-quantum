@@ -757,10 +757,25 @@ def _pinned(tq, chain):
     return sorted(seen) == sorted(chain), sorted(seen)
 
 
+def _jsonable(o):
+    if isinstance(o, np.ndarray):
+        return o.tolist()
+    if isinstance(o, (np.floating, np.integer)):
+        return o.item()
+    raise TypeError(f"not JSON serialisable: {type(o).__name__}")
+
+
 def _write(raw, out):
     OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / "raw.json").write_text(json.dumps(raw, indent=1))
-    (OUT / "ibm19_results.json").write_text(json.dumps(out, indent=1))
+    # STRIP PRIVATE KEYS. analyze() stashes the readout-correction matrix on
+    # `raw` as _Minv, and that ndarray killed json.dumps AFTER a completed job
+    # had already printed all five gates as passing -- 252 circuits of QPU time
+    # one exception away from being lost. Nothing starting with "_" is data.
+    clean = {k: v for k, v in raw.items() if not k.startswith("_")}
+    OUT.joinpath("raw.json").write_text(
+        json.dumps(clean, indent=1, default=_jsonable))
+    OUT.joinpath("ibm19_results.json").write_text(
+        json.dumps(out, indent=1, default=_jsonable))
     print(f"\nwrote {OUT}/raw.json and ibm19_results.json")
 
 
@@ -816,9 +831,13 @@ def run_submit(shots=SHOTS, backend_name=None, instance=None, force=False):
     okp, seen = _pinned(tq, chain)
     if not okp:
         sys.exit(f"layout not pinned: touched {seen} vs pair {chain}")
-    print(f"  {len(circs)} circuits, pair {chain} PINNED "
-          f"({'same as IBM-18' if chain == [135, 139] else 'IBM-18 pair unavailable'})"
-          f", {len(circs)*shots:,} shots")
+    # Qubit INDICES matching IBM-18 means nothing on a different chip. The
+    # first version printed "same as IBM-18" for pair [135, 139] on ibm_fez,
+    # which is a different device entirely.
+    same = (chain == [135, 139] and be.name == "ibm_marrakesh")
+    print(f"  {len(circs)} circuits, pair {chain} PINNED on {be.name} "
+          f"({'same pair AND backend as IBM-18' if same else 'NOT IBM-18 hardware'})"
+          f", {sum(r['shots'] for r in idx):,} shots")
     pubs = [(c, None, r["shots"]) for c, r in zip(tq, idx)]
     job = SamplerV2(mode=be).run(pubs)
     print(f"  job {job.job_id()} submitted")
@@ -871,6 +890,14 @@ def run_recover(job_id, instance=None, shots=SHOTS):
            "job_ids": [job.job_id()], "layout": sorted(lay)}
     print(f"  recovered {len(counts)} pubs, layout {sorted(lay)}")
     _write(raw, analyze(raw))
+    # The submit path writes provenance only AFTER _write, so a crash there
+    # loses it. Recovery has to be able to rebuild it from the job alone.
+    try:
+        bobj = bk() if callable(bk) else None
+        if bobj is not None:
+            _provenance(bobj, [job])
+    except Exception as exc:
+        print(f"  (provenance unavailable on recovery: {exc})")
 
 
 def _provenance(backend, jobs):
