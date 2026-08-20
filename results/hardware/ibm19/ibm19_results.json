@@ -1,0 +1,101 @@
+{
+ "backend": "ibm_fez",
+ "layout": [
+  135,
+  139
+ ],
+ "job_ids": [
+  "da3adjk3jnrc73aeqk1g"
+ ],
+ "shots": 2000,
+ "dry": false,
+ "arms": {
+  "ent/virtual": {
+   "sv": 0.03229311538532369,
+   "null_p95": 0.035127635730513376,
+   "fires": false,
+   "lines": [
+    0.9972200512630682,
+    6.564462343340252
+   ],
+   "drift_slope": 0.0,
+   "null_median": 0.026227351663236816,
+   "sv_sd": 0.005704538116783486
+  },
+  "mix/virtual": {
+   "sv": 0.03712181965839209,
+   "null_p95": 0.03372017916681743,
+   "fires": true,
+   "lines": [
+    1.0202139911880497,
+    3.877074262141152
+   ],
+   "drift_slope": 0.0,
+   "null_median": 0.025902651981093365,
+   "sv_sd": 0.004159812027989761
+  },
+  "prod/coupled": {
+   "sv": 0.2005964578321781,
+   "null_p95": 0.025982911950856325,
+   "fires": true,
+   "lines": [
+    0.6875893201954564,
+    2.6611862422819543
+   ],
+   "drift_slope": 0.0,
+   "null_median": 0.02001362867875895,
+   "sv_sd": 0.004897060487791691
+  },
+  "ent/idle": {
+   "sv": 0.024885359655107093,
+   "null_p95": 0.041788184848323126,
+   "fires": false,
+   "lines": [
+    655833.4805685213,
+    2878883.938074731
+   ],
+   "drift_slope": 0.0,
+   "null_median": 0.031910452014331986,
+   "sv_sd": 0.005647831423150777
+  }
+ },
+ "gates": {
+  "1 positive control FIRES": true,
+  "2 entangled = control within 3 sd": true,
+  "3 tomographic C_lo95 > 0.30": true,
+  "4 matched control is separable": true,
+  "5 entangled line = native rate": true
+ },
+ "tomography": {
+  "ent": {
+   "C": 0.7442018812318902,
+   "C_lo95": 0.7103455376338641,
+   "purity": 0.9368798485930159
+  },
+  "ent+delay": {
+   "C": 0.3768832293015579,
+   "C_lo95": 0.35278408791675675,
+   "purity": 0.5890363034069673
+  },
+  "mix": {
+   "C": 0.031818840414828506,
+   "C_lo95": 0.010056119693937356,
+   "purity": 0.646414241817799
+  }
+ },
+ "scale": {
+  "sv_entangled": 0.03229311538532369,
+  "sv_matched_control": 0.03712181965839209,
+  "sv_coupled": 0.2005964578321781,
+  "control_sd": 0.004159812027989761,
+  "coupled_span": 0.16347463817378602,
+  "entangled_gap": 0.004828704273068404,
+  "gap_over_span": 0.029537941340693614,
+  "combined_sd": 0.007060155184841476,
+  "gap_in_sd": 0.6839374130806481,
+  "sensitivity_frac_of_span": 0.15910217094313492
+ },
+ "all_gates_pass": true,
+ "measured_drift": 0.0030137978823599376,
+ "max_detrend_slope": 0.0
+}
