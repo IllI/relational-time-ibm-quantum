@@ -1,0 +1,85 @@
+{
+ "backend": "ibm_marrakesh",
+ "layout": [
+  135,
+  139
+ ],
+ "job_ids": [
+  "da37g56aa69c739i9hg0"
+ ],
+ "shots": 2000,
+ "dry": false,
+ "detuning_measured": 0.801978147691333,
+ "detuning_sd": 0.0029517092232515772,
+ "detuning_signed": 0.801978147691333,
+ "detuning_theory": 0.8,
+ "rungs": {
+  "g=0.0": {
+   "split": 0.7900020614111054,
+   "split_sd": 1.2296295117395577,
+   "predicted": NaN,
+   "sv": 0.041652318147257346,
+   "sv_sd": 0.0038600516073986836,
+   "sv_z": 0.0
+  },
+  "g=0.4": {
+   "split": 1.1232276539190442,
+   "split_sd": 0.020466694403521755,
+   "predicted": 1.1327704751512646,
+   "sv": 0.11573742526373332,
+   "sv_sd": 0.005257767904399428,
+   "sv_z": 19.192776328294343
+  },
+  "g=0.55": {
+   "split": 1.3293043139372784,
+   "split_sd": 0.013963501726260283,
+   "predicted": 1.361311481393741,
+   "sv": 0.14458448965931436,
+   "sv_sd": 0.00526070940246158,
+   "sv_z": 26.666009157692
+  },
+  "g=0.7": {
+   "split": 1.6024682113850697,
+   "split_sd": 0.01376493088425785,
+   "predicted": 1.6134338999086455,
+   "sv": 0.16487500506530145,
+   "sv_sd": 0.0052076152302127305,
+   "sv_z": 31.922549087649312
+  },
+  "g=0.9": {
+   "split": 1.9713225705747544,
+   "split_sd": 0.014537238996027522,
+   "predicted": 1.9705757913296362,
+   "sv": 0.1881932643672711,
+   "sv_sd": 0.004502079784686379,
+   "sv_z": 37.963468140978755
+  }
+ },
+ "gates": {
+  "1 separable arm is the quietest": true,
+  "2 every rung > 10 sd over g=0": true,
+  "3 level repulsion, monotone": true,
+  "4 law beats constant model 10x": true
+ },
+ "idle": {
+  "split_rad_s": 861720.9978762459,
+  "split_sd": 468319.1368319073,
+  "zeta_Hz": 34286.78909452129,
+  "zeta_sd_Hz": 18633.82639283194,
+  "significance_shotnoise_only": 1.840029437416608,
+  "p_value_vs_damped_null": 0.657243816254417,
+  "null_median": 1339058.050547387,
+  "resolved": false,
+  "floor_Hz": 12787.72378516624,
+  "sv": 0.024110415023858436,
+  "sv_sd": 0.004429593774176233
+ },
+ "law": {
+  "chi2_parameter_free": 6.108863086952333,
+  "chi2_constant_model": 1538.2945236735632,
+  "gain": 251.8135538115337,
+  "constant_model": 1.5568387810375288
+ },
+ "all_gates_pass": true,
+ "gates_not_applicable": []
+}
