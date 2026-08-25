@@ -89,7 +89,7 @@ comfortable margin, while correctly leaving the product rung refused:
 computed after the fact, against gates that were pre-registered on raw fidelity
 specifically to avoid the overshoot failure mode already seen once (a dry run
 during design returned a mitigated fidelity of 1.0045). Substituting a new
-analysis after seeing which gate failed is exactly the move this programme does
+analysis after seeing which gate failed is exactly the move this program does
 not make. Gate 4's verdict on this run is **FAIL**, as pre-registered, and it
 stays that way.
 
