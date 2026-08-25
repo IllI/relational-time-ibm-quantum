@@ -629,7 +629,19 @@ if __name__ == "__main__":
     ap.add_argument("--backend")
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--shots", type=int, default=SHOTS)
+    ap.add_argument("--label", default="",
+                     help="suffix for the results directory, e.g. 'b' for a "
+                          "re-run -> results/hardware/ibm20b. Follows the "
+                          "ibm16/ibm16b precedent in this repo. Without it, "
+                          "--submit on an existing run WOULD OVERWRITE the "
+                          "original raw.json.")
     a = ap.parse_args()
+    if a.label:
+        OUT = pathlib.Path(f"results/hardware/ibm20{a.label}")
+        if OUT.exists() and any(OUT.iterdir()):
+            sys.exit(f"refusing to run: {OUT} already exists and is not "
+                     f"empty -- pick a different --label")
+        print(f"writing to {OUT} (original results/hardware/ibm20 untouched)")
     if a.preflight:
         preflight()
     elif a.dry:

@@ -1,0 +1,28 @@
+{
+ "backend": "ibm_fez",
+ "jobs": [
+  {
+   "job_id": "da6utm60ukec7382jj0g",
+   "metrics": {
+    "caller": "qiskit_ibm_runtime~sampler.py",
+    "qiskit_version": "qiskit_ibm_runtime-0.47.0,qiskit-2.4.1*,qiskit_aer-0.17.2",
+    "timestamps": {
+     "created": "2026-08-25T19:36:57.02135Z",
+     "finished": "2026-08-25T19:38:30.239263Z",
+     "running": "2026-08-25T19:36:58.331703Z"
+    },
+    "bss": {
+     "seconds": 43
+    },
+    "usage": {
+     "quantum_seconds": 43,
+     "seconds": 43,
+     "status": "complete"
+    }
+   }
+  }
+ ],
+ "calibration": {
+  "last_update_date": "2026-08-25 14:24:02-05:00"
+ }
+}
