@@ -178,11 +178,27 @@ def provenance_freshness(prov_path, raw_path=None):
     that ran at 2026-08-18T21:34 -- three hours later, across a maintenance
     window, so the calibration described a different device.
     """
+    import re
     from datetime import datetime
 
     def parse(t):
+        """Robust to IBM Runtime's fractional-second digit count.
+
+        Python's fromisoformat before 3.11 accepts exactly 3 or 6 fractional
+        digits and nothing else. IBM-20b's job timestamp came back as
+        '...19:36:57.02135Z' -- 5 digits -- which raised on this machine's
+        Python 3.10 and silently downgraded a real, on-record calibration
+        snapshot (13 minutes before the job) to 'timestamps unavailable'.
+        That is exactly backwards for a freshness check: a parser quirk must
+        never read as 'no data to check', or a genuinely stale run could pass
+        through unflagged the same way. Padding/truncating to 6 digits before
+        parsing removes the version dependency entirely.
+        """
+        t = str(t).replace("Z", "+00:00")
+        t = re.sub(r"(\.\d{1,6})\d*(?=[+-]\d{2}:\d{2}$|$)",
+                   lambda m: m.group(1).ljust(7, "0"), t)
         try:
-            return datetime.fromisoformat(str(t).replace("Z", "+00:00"))
+            return datetime.fromisoformat(t)
         except Exception:
             return None
 
