@@ -1,0 +1,68 @@
+{
+ "backend": "ibm_fez",
+ "layout": [
+  131,
+  132,
+  138
+ ],
+ "job_ids": [
+  "da6ukrk6l22c73dms68g"
+ ],
+ "shots": 4000,
+ "dry": false,
+ "readout_mitigated": true,
+ "rungs": {
+  "0.25": {
+   "ceiling": 0.8535533905932737,
+   "F": 0.8144869989450383,
+   "sd": 0.0058736971742071025,
+   "sigma": -6.651073504399563,
+   "certifies": false,
+   "F_mitigated": 0.9737093071772993,
+   "unphysical": false
+  },
+  "0.5": {
+   "ceiling": 0.49999999999999994,
+   "F": 0.7671874999999998,
+   "sd": 0.0040627424807442225,
+   "sigma": 65.76530539810533,
+   "certifies": true,
+   "F_mitigated": 0.9799829595581948,
+   "unphysical": false
+  },
+  "0.75": {
+   "ceiling": 0.8535533905932741,
+   "F": 0.8167802732047528,
+   "sd": 0.0052154380520311495,
+   "sigma": -7.050820472155742,
+   "certifies": false,
+   "F_mitigated": 0.9792704932680093,
+   "unphysical": false
+  },
+  "1.0": {
+   "ceiling": 0.9999999999999999,
+   "F": 0.9287499999999997,
+   "sd": 0.004051442451460965,
+   "sigma": -17.586329030616525,
+   "certifies": false,
+   "F_mitigated": 0.9964806807624913,
+   "unphysical": false
+  }
+ },
+ "gates": {
+  "1 pi/2 rung certifies (>5 sd)": true,
+  "2 Bell control refuses": true,
+  "3 product rung refuses": true,
+  "4 off-centre rungs certify": false,
+  "5 margins order as predicted": true
+ },
+ "bell_control": {
+  "F": 0.21781249999999996,
+  "sd": 0.0061197551204582494,
+  "ceiling": 0.49999999999999994,
+  "refuses": true
+ },
+ "measured_drift": 0.0034425145104896165,
+ "any_unphysical_mitigated": false,
+ "all_gates_pass": false
+}

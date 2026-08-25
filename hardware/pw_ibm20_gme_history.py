@@ -424,6 +424,18 @@ def pick_layout(backend):
 
     The construction needs CX(A,B) and CX(C,B), so SYS_B must neighbour both
     SYS_A and CLK. Returned as initial_layout indexed by circuit wire.
+
+    SCORES READOUT ERROR, NOT ONLY 2Q GATE ERROR. The first version scored
+    candidate triples on CX error alone. On ibm_fez it landed on physical
+    qubit 131 for SYS_B, whose two-qubit gates were fine but whose readout
+    carried a 23.1% |1>-> |0> error -- ten to twenty times the other two
+    qubits on the same triple (0.5-1.4%). That one defect alone accounted for
+    the entire shortfall on the two low-headroom rungs (ceiling 0.8536): gate
+    4 failed on the pre-registered raw-fidelity analysis, and a targeted
+    single-qubit correction of exactly that qubit recovered all three
+    entangled rungs with margin while correctly leaving the product control
+    refused. The bound itself was never in doubt; the layout picker was blind
+    to the metric that mattered here.
     """
     adj = {}
     for a, b in backend.coupling_map:
@@ -441,10 +453,19 @@ def pick_layout(backend):
                 continue
         return 1e-2
 
+    def readout_err(q):
+        if props is None:
+            return 1e-2
+        try:
+            return float(props.readout_error(q))
+        except Exception:
+            return 1e-2
+
     best = None
     for mid, nbrs in adj.items():
         for a, c in itertools.combinations(sorted(nbrs), 2):
-            cost = err(mid, a) + err(mid, c)
+            cost = (err(mid, a) + err(mid, c)
+                    + 3.0 * (readout_err(mid) + readout_err(a) + readout_err(c)))
             if best is None or cost < best[0]:
                 best = (cost, [int(mid), int(a), int(c)])   # wire0=B, 1=A, 2=C
     if best is None:
