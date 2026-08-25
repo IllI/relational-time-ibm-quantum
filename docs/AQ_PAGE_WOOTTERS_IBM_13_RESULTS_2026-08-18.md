@@ -67,7 +67,7 @@ pathology appeared with concurrence in IBM-12.
 
 The mimic was constructed from the ideal prediction and locked before
 submission, never fitted to results. This is the third instance of IBM-3's
-theorem in the programme, and the paragraph above prevents the exact overclaim
+theorem in the program, and the paragraph above prevents the exact overclaim
 that sank IBM-2.
 
 **The mimic is ~1 two-qubit gate shallower than the history arm at some `ν`**
@@ -200,7 +200,7 @@ pre-registration says all margins should be evaluated as excess over a
 noise-matched Aer reference; `analyze()` compares raw distributions instead. A
 matched reference would absorb the depth systematic. Implementing it now, after
 seeing that the gate failed by 0.0002, would be changing the statistic to
-rescue the result — the precise move this programme's discipline exists to
+rescue the result — the precise move this program's discipline exists to
 prevent. **It belongs in the next run's pre-registration, not in a re-analysis
 of this one.**
 
@@ -218,7 +218,7 @@ third physical chain `[146, 147, 148, 149, 150, 151]`.
 ```
 
 **The crossover narrows from `[0.65, 0.80]` to `[0.65, 0.70]`** — a factor of
-three, and the tightest localisation the programme has.
+three, and the tightest localisation the program has.
 
 **`ν = 0.65` now has three independent measurements on three different physical
 chains:**
@@ -274,8 +274,8 @@ strongest evidence in this run, and it does not depend on Gate 5 in either job.
 
 ## What it does not establish
 
-The clocks and their evolution are **externally programmed**, as everywhere in
-this programme. Two clocks agreeing about a system they were each independently
+The clocks and their evolution are **externally programd**, as everywhere in
+this program. Two clocks agreeing about a system they were each independently
 wired to track is not a shared time in any observer-free sense. The
 clock/system splits are imposed rather than derived, and the certification is
 device-dependent — limitations 1 and 5, neither closed by this run.

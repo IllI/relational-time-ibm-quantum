@@ -91,7 +91,7 @@ how well any phase in this run is determined — differences smaller than ~0.2
 rad should not be read as real.
 
 **Nothing here is a shared temporal reference.** The loops are externally
-programmed, as everywhere in this programme. And the headline — that both
+programd, as everywhere in this program. And the headline — that both
 constructions are on the budget — is *derived*; the hardware content is the
 measured divergence and its shape.
 

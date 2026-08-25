@@ -26,7 +26,7 @@ provenance_freshness() below, and it is four lines.
 
 Kept rather than deleted because the negative is the useful part: it says where
 NOT to spend effort, and the same statistic tuned until it separated would have
-been exactly the failure mode that produced this programme's retraction.
+been exactly the failure mode that produced this program's retraction.
 
 --- original intent, unchanged below ---
 
@@ -40,7 +40,7 @@ drifts out of family -- mid-run, not hours later in provenance.
 
 WHAT THIS IS NOT. It does not certify anything and must never enter a
 certification chain. A learned or fitted model has no separable bound, and this
-programme has three runs showing what happens to observables that lack one:
+program has three runs showing what happens to observables that lack one:
 IBM-2 (a zero-entanglement product state scored 4.2x higher than the history
 state), IBM-3 (a separable mixture scored 1.7x higher on the joint witness built
 to fix it), and the two-line theorem that generalises both. Certification stays

@@ -20,7 +20,7 @@ system under a time-independent Hamiltonian has exactly ONE Bohr gap, so any
 local observable on it oscillates at exactly one frequency -- whatever the
 state, whatever the observable. Two resolved lines in a single-qubit signal
 therefore cannot be produced separably. Verified over 4000 random triples in
-theory/verify_joint_mode.py. This is the first gate in this programme resting
+theory/verify_joint_mode.py. This is the first gate in this program resting
 on a bound of that kind; IBM-13 gate 1, IBM-16 gate 4 and IBM-17 gate 3 all
 failed for want of exactly it.
 

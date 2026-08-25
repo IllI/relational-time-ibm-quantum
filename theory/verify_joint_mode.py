@@ -10,7 +10,7 @@ That fact is about MAGNITUDES. It says nothing about RATES, and a rate is a
 different kind of quantity: the Bohr frequencies of a coupled pair are
 properties of the joint Hamiltonian, and a local observable on one clock can
 carry them. This asks whether that is true, and whether it survives a separable
-bound -- which is where three earlier gates in this programme died.
+bound -- which is where three earlier gates in this program died.
 
 WHAT IS BEING TESTED, each falsifiable here before any hardware:
 

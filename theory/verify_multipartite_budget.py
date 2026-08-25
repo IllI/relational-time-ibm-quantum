@@ -4,7 +4,7 @@
 THE GAP THIS TESTS. The synthesis repository's budget argument covers functions
 of PAIRWISE correlation magnitudes, and says so explicitly. It does NOT cover
 the 3-tangle tau_ABC, which was zero by construction in every family the
-programme measured. If a multipartite invariant escapes the accounting, it is
+program measured. If a multipartite invariant escapes the accounting, it is
 the last candidate for a quantity two or more clocks could share.
 
 WHAT IS ALREADY KNOWN, and must not be re-measured:
@@ -23,7 +23,7 @@ THE WELL-POSED QUESTION, which is what this file tests numerically:
     can EVERY party hold a large residual at the same time?
 
 If the residual is itself exhausted -- if one party's share comes out of
-another's -- the budget extends and the programme's negative answer is complete.
+another's -- the budget extends and the program's negative answer is complete.
 If several parties can hold large residuals simultaneously, there is a shared
 multipartite resource and it is worth a hardware design.
 
@@ -206,7 +206,7 @@ def verdict(shareable: bool, confounded: bool = True) -> bool:
         print("   the 3-tangle, and GHZ/W show it trading against pairwise")
         print("   terms -- the budget restated, not an escape from it.\n")
         print("   The budget therefore extends to the multipartite case, and")
-        print("   the programme's negative answer is complete: no quantity it")
+        print("   the program's negative answer is complete: no quantity it")
         print("   examined -- pairwise magnitude, geometric phase in either")
         print("   formulation, or multipartite residual -- escapes.\n")
         print("   Caught by running the confound check BEFORE writing a")
@@ -215,7 +215,7 @@ def verdict(shareable: bool, confounded: bool = True) -> bool:
     if shareable:
         print("   The residual is NOT exhausted the way pairwise concurrence is:")
         print("   every party can hold a substantial share at once. That makes")
-        print("   it the first quantity in this programme that is not obviously")
+        print("   it the first quantity in this program that is not obviously")
         print("   spent by being shared, and therefore the only remaining")
         print("   candidate worth a hardware design.")
         print()
@@ -231,11 +231,11 @@ def verdict(shareable: bool, confounded: bool = True) -> bool:
         print("         difference -- but differences of noisy tomography are")
         print("         exactly where IBM-12's estimator bias lived.")
         print("     (c) a literature sweep on multipartite monogamy. The")
-        print("         programme is six or seven for seven on rediscovering")
+        print("         program is six or seven for seven on rediscovering")
         print("         theorems, and this is a heavily worked area.")
     else:
         print("   The residual IS exhausted like everything else. The budget")
-        print("   extends to the multipartite case and the programme's negative")
+        print("   extends to the multipartite case and the program's negative")
         print("   answer is complete. No hardware design is warranted.")
     print()
     return True

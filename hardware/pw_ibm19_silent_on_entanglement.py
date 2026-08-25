@@ -5,7 +5,7 @@ IBM-18 showed the certificate fires when two clocks are coupled: two resolved
 lines in a single-qubit signal, which no separable evolution can produce. That
 is half an instrument. The other half is that it must NOT fire on a state that
 is entangled but not coupled -- otherwise it is an entanglement detector
-wearing a rate costume, and this programme has already proved no local
+wearing a rate costume, and this program has already proved no local
 observable can be one.
 
 Closed form settles it exactly: after decoupling, clock A shows ONE line at

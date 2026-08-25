@@ -6,11 +6,11 @@ sharpen IBM-7's commensurability result and constrain any follow-up run that
 uses more than one clock.
 
 They live here rather than in a successor repository because they are about
-*this* programme's clocks. IBM-7 established that a finite cyclic constraint
+*this* program's clocks. IBM-7 established that a finite cyclic constraint
 closes exactly only at commensurate rates; these say what else is forced once
 more than one clock is in play.
 
-Both exist because this programme spent two hardware runs (IBM-6, IBM-8)
+Both exist because this program spent two hardware runs (IBM-6, IBM-8)
 measuring a quantity its own construction had fixed at +1. The rule that came
 out of it:
 

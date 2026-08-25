@@ -84,7 +84,7 @@ the honest measure of its accuracy, not the ladder's `δ = 0` point.
 ## Honest ledger
 
 **Three of four gates pass, and the one that failed is mine, not the device's.**
-That is the third gate in this programme whose threshold encoded something the
+That is the third gate in this program whose threshold encoded something the
 physics does not support — after IBM-13's vacuous non-vacuity gate and IBM-16's
 absolute purity threshold.
 

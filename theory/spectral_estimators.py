@@ -9,7 +9,7 @@ uniformly-sampled complex signal
 which is exactly the form of a coupled-clock trajectory read out as
 <X_A>(t) + i<Y_A>(t). They are decades old, they have no free parameters
 beyond the assumed model order, and they are the BASELINE any learned model in
-this programme has to beat before it is allowed to claim anything.
+this program has to beat before it is allowed to claim anything.
 
 WHY THIS FILE EXISTS SEPARATELY. Every recorded `D-LinOSS - ridge` value across
 this campaign was negative. If a sequence model is going to be pointed at the

@@ -74,7 +74,7 @@ def trace_distance(r, s):
 
 
 def clock_marginal_witness(rho):
-    """The programme's d=2 witness on q0 (the clock): TVD from uniform in the
+    """The program's d=2 witness on q0 (the clock): TVD from uniform in the
     Fourier (Hadamard) basis, which for one qubit is |Re rho_01| ... using the
     full off-diagonal magnitude as in verify_companion_result."""
     m = rho.reshape(2, 2, 2, 2)             # (q1,q0,q1',q0')

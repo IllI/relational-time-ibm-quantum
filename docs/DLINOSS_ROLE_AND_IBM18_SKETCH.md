@@ -68,7 +68,7 @@ of them.
 
 ## What D-LinOSS would have to beat
 
-Stated up front, because the programme's record demands it: **every recorded
+Stated up front, because the program's record demands it: **every recorded
 `D-LinOSS − ridge` value across the campaign was negative**, and it was retired
 from detector duty for that reason.
 
@@ -86,7 +86,7 @@ was learning the geometry of state transitions rather than detecting a signal.
 
 **Pre-registration for any such attempt:** ridge and the BLP scalar are run
 first on the same data, and D-LinOSS is reported against them whatever the
-outcome. Its documented value in this programme has been diagnostic — its
+outcome. Its documented value in this program has been diagnostic — its
 *structured* failures named the right variables — and that remains a legitimate
 result to report.
 

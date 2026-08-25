@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """AQ-PAGE-WOOTTERS-IBM-13 -- two genuine d=4 clocks, each with its own system.
 
-THE GAP. Every run in this programme has used ONE clock. No published hardware
+THE GAP. Every run in this program has used ONE clock. No published hardware
 experiment appears to use two clocks with d > 2, an independent evolving system
 on each, and conditional dynamics verified against either.
 

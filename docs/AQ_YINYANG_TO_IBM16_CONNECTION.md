@@ -73,7 +73,7 @@ quantity measured directly as a complex amplitude. **The analogy is real at the
 level of encoding and false at the level of error propagation**, and the second
 half only became clear by testing it.
 
-## What this means for the programme
+## What this means for the program
 
 There is **no new hardware experiment** in this connection. IBM-16 already has
 the right structure, and the AQ-YINYANG lesson explains *why* it does rather
@@ -91,13 +91,13 @@ field:
   **arrival-time or joint-spectral correlations**, not from anything the
   entanglement emits on its own.
 
-This programme reached the same wall from the opposite direction, and IBM-16 is
+This program reached the same wall from the opposite direction, and IBM-16 is
 the honest instrument that survives it: **the recoverable information is the
 trajectory along the complementarity budget, not a quantity that escapes it.**
 The phase reads `r`; tomography reads `C`; the gap between them witnesses
 departure from the pure-state manifold. That is metrology and channel
 diagnostics, and it is bounded by Holevo like everything else.
 
-**No claim is made, here or anywhere in this programme, that entanglement emits
+**No claim is made, here or anywhere in this program, that entanglement emits
 a decodable temporal signal.** The measured content is the budget trajectory,
 which is exactly what the surrounding literature also finds.

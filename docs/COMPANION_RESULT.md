@@ -2,7 +2,7 @@
 
 *Stated formally, with the theorems attributed and the measured content
 separated from them. The narrative version, with the full tables and the two
-programmes' context, is the [synthesis repository's README](https://github.com/IllI/relational-entanglement-network); this document is the
+programs' context, is the [synthesis repository's README](https://github.com/IllI/relational-entanglement-network); this document is the
 claim itself and its scope.*
 
 Everything below is reproducible in under a second, from the synthesis
@@ -16,7 +16,7 @@ python theory/verify_companion_result.py
 
 ## The statement
 
-> Every correlation magnitude measured by either companion programme is drawn
+> Every correlation magnitude measured by either companion program is drawn
 > on a single conserved unit, and that unit is spent twice over: once between a
 > subsystem's local coherence and its entanglement with a partner, once between
 > its entanglement with one partner and with another. A Page–Wootters clock is
@@ -35,9 +35,9 @@ V² + P² + C² = 1
 ```
 
 `V` single-party visibility, `P` predictability, `C` concurrence. The
-relational-time programme's clock-marginal witness is `W = V/2`, and `P = 0`
+relational-time program's clock-marginal witness is `W = V/2`, and `P = 0`
 for the family it uses because the clock populations are flat by construction.
-The relation the programme derived independently, `(2W)² + C² = 1`, is that
+The relation the program derived independently, `(2W)² + C² = 1`, is that
 theorem's `P = 0` slice. **It is not a new result and is not presented as one.**
 
 **Across pairs** — Coffman, Kundu & Wootters, *Distributed entanglement*,
@@ -76,13 +76,13 @@ the clock.
    with its own system has no measurable correlation with the second clock.
    That is the no-go, measured rather than argued.
 4. **The exhaustion consequence**, i.e. that (1) covers the whole class of
-   observables either programme measured, so the failure to find a shared-clock
+   observables either program measured, so the failure to find a shared-clock
    magnitude is structural rather than a limitation of the apparatus.
 
 ## Scope, stated as limits
 
 - **The argument covers functions of pairwise correlation magnitudes.** That is
-  every observable either programme measured. It does **not** cover genuine
+  every observable either program measured. It does **not** cover genuine
   multipartite invariants — `τ_ABC` was zero by construction in the family used
   and is untouched by the argument.
 - **It does not cover quantities that are not magnitudes.** See below.
@@ -93,7 +93,7 @@ the clock.
 - **The identities are not the measurement.** Saturation is forced by
   construction. It is asserted in preflight and excluded from the gates in both
   runs, because measuring a quantity fixed by construction is a mistake this
-  programme has published twice (IBM-6, IBM-8).
+  program has published twice (IBM-6, IBM-8).
 - **Concurrence from tomography is a biased estimator.** IBM-12's raw deficit
   bows at intermediate entanglement even in pure simulation. Only excess over a
   noise-matched Aer reference run through the same estimator is interpretable;

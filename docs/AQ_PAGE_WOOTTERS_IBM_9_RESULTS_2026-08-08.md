@@ -62,7 +62,7 @@ fidelity witness escaped it.
 ## Scope
 
 This demonstrates the **interference mechanism underlying quantum time
-dilation** in an engineered 5-qubit system with programmed, dimensionless rate
+dilation** in an engineered 5-qubit system with programd, dimensionless rate
 ratios. It is **not** a measurement of gravitational time dilation: no metric,
 no `G`, no `c`, and the α values used correspond to ratios unreachable in any
 real gravitational setting (realistic dilation is ~10⁻¹⁰, eight orders below

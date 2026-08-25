@@ -2,10 +2,10 @@
 
 **Executed 2026-08-17 on `ibm_marrakesh`.** 1 job, 53 circuits, 4 000 shots each.
 **All 9 pre-registered gates pass.** Two qubits — the cheapest and shallowest
-run in the programme.
+run in the program.
 
 This is the hardware test of the companion result
-([`COMPANION_RESULT.md`](COMPANION_RESULT.md)): that this programme's
+([`COMPANION_RESULT.md`](COMPANION_RESULT.md)): that this program's
 clock-marginal coherence witness is not a weak entanglement witness but an
 **anti-witness**, suppressed by the very thing it was taken to indicate.
 
@@ -76,10 +76,10 @@ within 0.006, while CHSH separates the same two states by 0.80.** `R(θ)` is a
 single-setting joint rate, so IBM-3's theorem applies directly: such a
 distribution is separably reproducible and cannot certify nonclassicality.
 
-This is the **third independent instance** of that theorem in this programme —
+This is the **third independent instance** of that theorem in this program —
 after the clock-coherence witness (IBM-2) and single-basis joint correlation
 (IBM-3) — and the first time it has been demonstrated against an observable
-from outside the programme. It is not a criticism of Svozil's certification,
+from outside the program. It is not a criticism of Svozil's certification,
 which rests on CHSH and is consistent with everything here; it is a boundary on
 what the excess by itself can support.
 
@@ -103,7 +103,7 @@ complete complementarity relation** `V² + P² + C² = 1`
 ([Phys. Rev. A **68**, 022107, 2003](https://doi.org/10.1103/PhysRevA.68.022107)),
 with `V` the single-party visibility, `P` the predictability, and `W = V/2`. `P`
 vanishes here because the clock populations are flat by construction. Recorded
-as a known theorem rather than a finding — one of six times in this programme
+as a known theorem rather than a finding — one of six times in this program
 that a derived result turned out to be standard. What this run contributes is
 the measured hardware curve, and the demonstration that the relation survives on
 *mixed* states, where the marginal-entropy identity that forces it fails.
@@ -125,7 +125,7 @@ divided out.
 not spacelike separated, so the no-signalling and fair-sampling assumptions are
 not enforced by geometry. A CHSH violation here is a stronger certification than
 a fidelity witness — it does not assume the measurement operators are what their
-labels say — but it does not close the relational-time programme's limitation 5.
+labels say — but it does not close the relational-time program's limitation 5.
 
 **Three of my own errors were caught by preflight assertions before any shot was
 spent:** the Horodecki construction had the two measurement roles swapped
@@ -145,7 +145,7 @@ a hardware prediction.
 > reproduced by a zero-entanglement product state to within 0.006, while CHSH
 > separates the same states by 0.80.
 
-The programme's certification threshold is now measured from both directions:
+The program's certification threshold is now measured from both directions:
 what fails, and what the failing quantity does instead.
 
 ## Provenance

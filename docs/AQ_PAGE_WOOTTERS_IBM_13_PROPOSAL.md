@@ -8,7 +8,7 @@ numpy only, no QPU, under a second.
 
 ## The gap this fills
 
-Every run in this programme has used **one** clock. The multi-clock
+Every run in this program has used **one** clock. The multi-clock
 Page–Wootters literature is theoretically active — clock switching, frame
 dependence, temporal delocalization — but no published hardware experiment
 appears to have simultaneously used **two genuine `d > 2` clocks**, attached an
@@ -109,7 +109,7 @@ point is empirical.
 4. **Crossover located.** The largest `ν` clearing gate 3 is identified, with
    the next setting failing beyond bootstrap error.
 5. **Separable mimic — the control that stops the overclaim.** Specified in
-   full below, because this is the last place the programme's recurring
+   full below, because this is the last place the program's recurring
    mistake can still hide.
 6. **Noise-matched reference.** All margins evaluated as excess over an Aer
    reference at the live calibration, computed in-process before submission —
@@ -182,7 +182,7 @@ removes the excuse.
 > Certification continues to rest only on the multi-setting fidelity
 > witnesses.*
 
-Not as a finding. It is the third instance of a theorem this programme already
+Not as a finding. It is the third instance of a theorem this program already
 proved, and its job is to prevent a single-basis visibility from being read as
 evidence of quantum relational structure.
 
@@ -243,7 +243,7 @@ window and a located crossover, not for a specific one.
 
 ## Feasibility, honestly
 
-**This is the largest circuit the programme has proposed, and it may not
+**This is the largest circuit the program has proposed, and it may not
 survive.** Roughly 12 CX before routing: two clock–clock couplings and four
 controlled phases. Each system must reach both qubits of its own clock, and the
 clock registers must reach each other — more connectivity than a heavy-hex
@@ -282,8 +282,8 @@ tells the next attempt to buy shallower preparation rather than more shots.
 
 ## What it would still not show
 
-The clocks and their evolution are **externally programmed**, as everywhere in
-this programme. Two clocks agreeing about a system they were each independently
+The clocks and their evolution are **externally programd**, as everywhere in
+this program. Two clocks agreeing about a system they were each independently
 wired to track is not a shared time in an observer-free sense. The
 clock/system splits are imposed, not derived, and the certification remains
 device-dependent — limitations 1 and 5, neither closed by this run.

@@ -124,6 +124,6 @@ supplied by entanglement rather than temperature. And that both are on the
 entanglement budget, closing the synthesis repository's question.
 
 **Would not:** identify either as *the* geometric phase, or as a shared temporal
-reference. The loops remain externally programmed. And the budget answer is
+reference. The loops remain externally programd. And the budget answer is
 derived here — the hardware content is the divergence and its survival under
 decoherence, not the fact of entanglement dependence.

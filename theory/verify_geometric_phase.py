@@ -184,7 +184,7 @@ def what_is_open() -> bool:
     print("       visibility as a witness of general relativistic proper time,")
     print("       Nat. Commun. 2, 505 (2011) -- visibility lost to which-path")
     print("       information, with proper time supplying it. The structural")
-    print("       parallel to this programme's complementarity is real; the")
+    print("       parallel to this program's complementarity is real; the")
     print("       retracted result is not the way to reach it.\n")
     return True
 

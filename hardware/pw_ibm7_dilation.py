@@ -61,7 +61,7 @@ d - alpha produce IDENTICAL samples: at d=4, alpha=1 and alpha=3 are
 indistinguishable, as are 0.5 and 3.5. A d-state clock therefore resolves a
 rate ratio only within the Nyquist range alpha <= d/2. The rate fit is
 restricted accordingly; a first attempt scanning to alpha=3 returned 2.998 for
-a programmed alpha=1.0, which is the alias, not an error in the data.
+a programd alpha=1.0, which is the alias, not an error in the data.
 
 ARMS, per alpha:
   conditional   <X_B|t> = cos(alpha*theta*t); fit the rate, recover alpha
@@ -222,7 +222,7 @@ def main() -> None:
                         "dilation (alpha-1 ~ 4.5e-10 at GPS orbit) is eight orders of magnitude "
                         "below this hardware's noise floor; only the MECHANISM is demonstrated."),
               "gates": {
-                  "gate1_alpha_recovered": "fitted alpha within 0.15 of programmed, R^2 > 0.90",
+                  "gate1_alpha_recovered": "fitted alpha within 0.15 of programd, R^2 > 0.90",
                   "gate2_matched_echo_highest": "matched echo exceeds both mismatched pairings",
                   "gate3_commensurability": "matched echo is high at INTEGER alpha (constraint "
                                             "closes) and clearly lower at non-integer alpha "

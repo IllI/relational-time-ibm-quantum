@@ -25,7 +25,7 @@ inside one of them?*
 
 **The answer is yes, and it is not in tension with the through-line.** A
 frequency says nothing about how much budget was spent; it says at what rate.
-The programme's negative result and this positive one are about different
+The program's negative result and this positive one are about different
 quantities, and together they say something sharper than either alone:
 
 > A clock cannot see **who** it is entangled with. It can see **that** it is

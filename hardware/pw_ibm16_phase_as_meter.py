@@ -23,7 +23,7 @@ at dC ~ 0.007-0.03 -- and each uses ONE ancilla setting pair (X, Y) against the
 NINE settings a two-qubit tomographic reconstruction needs.
 
 WHAT THIS IS NOT. It is not a channel-capacity result. Holevo bounds what can
-be transmitted and nothing here touches that; the programme's own applied
+be transmitted and nothing here touches that; the program's own applied
 section already closed that question. This is metrology and channel
 diagnostics: the phase reports what happened to the entanglement, not more of
 it than Holevo allows.

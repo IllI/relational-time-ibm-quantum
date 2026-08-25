@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """AQ-PAGE-WOOTTERS-IBM-11 -- the coherence witness runs backwards against CHSH.
 
-THE CLAIM. The clock-marginal coherence witness used throughout this programme
+THE CLAIM. The clock-marginal coherence witness used throughout this program
 reads a MARGINAL. For a bipartite pure state the marginal entropy IS the
 entanglement entropy, so entanglement is exactly what flattens the distribution
 the witness measures. The witness is therefore not a weak entanglement witness
@@ -44,7 +44,7 @@ witness sits exactly at the classical CHSH boundary of 2, and the state that
 saturates Tsirelson's bound has a witness of exactly zero.
 
 IS THIS CONTINGENT? Asked before designing the run, per the standing rule this
-programme acquired by spending IBM-6 and IBM-8 on a quantity fixed at +1 by
+program acquired by spending IBM-6 and IBM-8 on a quantity fixed at +1 by
 construction.
 
   For IDEAL PURE states the anti-correlation is FORCED -- marginal entropy is
@@ -86,7 +86,7 @@ LAMBDAS = (0.0, 0.25, 0.5, 0.75, 1.0)
 # rather than the singlet, and its ANTI-coincidence P(+,-) reproduces Svozil's
 # R(theta) exactly (verified to 6 decimals in preflight).
 #
-# Chosen for two reasons the programme cares about. The curves CROSS EXACTLY at
+# Chosen for two reasons the program cares about. The curves CROSS EXACTLY at
 # 90 and 180 degrees, giving two internal nulls where any measured excess is
 # purely instrumental -- a free calibration of the excess estimator. And the
 # absolute excess peaks at 140.46 deg (0.0526), the best signal-to-noise point

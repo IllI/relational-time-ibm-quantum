@@ -4,7 +4,7 @@
 circuits, 576 000 shots, pair `[135, 139]` **pinned and verified**, backend
 `operational=True status='active'`. Calibration **brackets the job at −0.5 h**.
 
-**All four gates pass.** This is the first run in the programme whose gates rest
+**All four gates pass.** This is the first run in the program whose gates rest
 on a *proved* separable bound rather than a fitted threshold — and the first
 where every gate passed.
 
@@ -41,7 +41,7 @@ that arm — nothing is imported from a simulator.
 Residuals in units of their own error bars: `−0.46, −2.24, −0.77, +0.05`. One
 point at `2.2 sd` out of four is ordinary.
 
-## Why this matters to the programme, and why it is not a contradiction
+## Why this matters to the program, and why it is not a contradiction
 
 Papers 1–3 established that a local observable reports **how much** budget a
 subsystem spent and never **who** it was spent with — concurrence, purity, Bloch

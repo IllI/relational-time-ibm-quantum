@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """AQ-PAGE-WOOTTERS-IBM-13 -- exact predictions for the two-clock run.
 
-Two genuine d = 4 clocks. The question the programme has not asked: can two
+Two genuine d = 4 clocks. The question the program has not asked: can two
 clocks that are each demonstrably good Page-Wootters clocks also read each
 other's systems -- and what does that cost?
 
 This script exists to settle on paper everything that CAN be settled on paper,
-which is the standing rule this programme acquired by spending IBM-6 and IBM-8
+which is the standing rule this program acquired by spending IBM-6 and IBM-8
 measuring quantities fixed by construction. It closed one design outright.
 
 PART 1 -- the obvious design is dead. One shared system, two clocks: NO

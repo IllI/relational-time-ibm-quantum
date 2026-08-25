@@ -23,7 +23,7 @@ reaching an observable that provably cannot be mimicked. What survives is a
 hardware-measured account of the Page–Wootters mechanism's defining
 properties — **entangled, stationary up to a global phase, internally
 evolving, and supporting coherent superposition and interference between two
-programmed relational evolution rates** — each certified by a distinct
+programd relational evolution rates** — each certified by a distinct
 observable rather than inferred from one tomographic fit.
 
 > [!IMPORTANT]
@@ -41,19 +41,19 @@ observable rather than inferred from one tomographic fit.
 > `docs/AQ_PAGE_WOOTTERS_IBM_10_RESULTS_2026-08-09.md`.
 
 > [!NOTE]
-> **Companion result — every magnitude this programme measured is on one
+> **Companion result — every magnitude this program measured is on one
 > budget, and the budget is why a shared clock cannot be built from it.** This
-> programme and [twisted-spin-ptm](https://github.com/IllI/twisted-spin-ptm)
+> program and [twisted-spin-ptm](https://github.com/IllI/twisted-spin-ptm)
 > ran independently and measure the *same law*: coherence as a product of
 > half-angle state overlaps, one factor per informed party — there against
 > coupling angle (`T_xx = cos(χt/2)^(N−2)`), here against time
 > (`ρ_C = cos(Δt·π/d)`). Exact, not analogical.
 >
-> **Within a pair**, this programme's headline witness reads a **marginal**, and
+> **Within a pair**, this program's headline witness reads a **marginal**, and
 > entanglement is exactly what flattens what it measures. That is the `P = 0`
 > slice of the **Jakob–Bergou complete complementarity relation**
 > `V² + P² + C² = 1` (Phys. Rev. A **68**, 022107, 2003), with `W = V/2` — a
-> known theorem, stated here because this programme derived it independently as
+> known theorem, stated here because this program derived it independently as
 > `(2W)² + C² = 1` and it would be easy to present as a finding. A
 > zero-entanglement product state outscores the maximally entangled history
 > state at every `d`, and the exact `d = 4` ratio (`0.750 / 0.176777 = 4.24`)
@@ -69,9 +69,9 @@ observable rather than inferred from one tomographic fit.
 > else — so no correlation magnitude can be a shared temporal reference between
 > two good clocks.**
 >
-> The sibling supplies what this programme cannot: a *separable* state with
+> The sibling supplies what this program cannot: a *separable* state with
 > maximally mixed marginals (`I/4` at `χt = π`, concurrence 0) to pair against
-> this programme's maximally entangled `d = 2` null. Independently converged on
+> this program's maximally entangled `d = 2` null. Independently converged on
 > by [arXiv:2512.09100](https://arxiv.org/abs/2512.09100), whose singlet clock
 > has uninformative marginals for the same reason:
 > [`docs/COMPANION_RESULT.md`](docs/COMPANION_RESULT.md).
@@ -267,7 +267,7 @@ it was shown to be insufficient.
 > that stationarity (R² = 0.994), subject to a **hardware-measured
 > commensurability condition for exact cycle closure of a finite cyclic
 > clock**, and **supporting coherent superposition and interference between
-> two programmed relational evolution rates** (interference 0.2411 where every
+> two programd relational evolution rates** (interference 0.2411 where every
 > classical rate mixture predicts zero). **The first three hold jointly on a
 > single preparation** (IBM-10: F = 0.9014 with 95% CI [0.8913, 0.9113],
 > joint echo 0.8630 at 42σ–143σ,
@@ -370,7 +370,7 @@ The narrow Movement I result, which the above is built on:
 > irrational rate ratios: in continuum or noncyclic models such ratios simply
 > generate quasiperiodic, nonrepeating relational trajectories. With that
 > scope: the constraint closes only at integer
-> `α`, and the measured conditional frequency tracks the programmed rate over
+> `α`, and the measured conditional frequency tracks the programd rate over
 > `α ∈ [0.5, 3]`. One pre-registered gate failed and the failure was
 > informative — the matched pairing is *not* maximal at `α = 0.75`, exactly as
 > theory says it should not be, so the gate encoded a false assumption and the
@@ -382,13 +382,13 @@ The narrow Movement I result, which the above is built on:
 > the discrete analogue of Smith & Ahmadi quantum time dilation
 > ([arXiv:1904.12390](https://arxiv.org/abs/1904.12390)). A which-rate qubit
 > `G` in `|+⟩` selects between `α₁ = 1` and `α₂ = 2`, so the system evolves
-> along two **programmed relational-rate histories** at once (the discrete
+> along two **programd relational-rate histories** at once (the discrete
 > analogue Smith & Ahmadi discuss for proper time; the circuit has no metric). Read `G` in **Z** and the result is
 > an ordinary classical mixture: the marginal tracks the closed-form
 > `[cos(α₁θt) + cos(α₂θt)]/2` (max residual 0.089) and post-selection recovers
 > the two branch rates at **0.981 and 1.964**, both R² 0.994. Read `G` in
 > **X** and conditioning on `G = +` shifts the dynamics by **0.2411** where the
-> corresponding incoherent mixture of the two programmed rate branches predicts
+> corresponding incoherent mixture of the two programd rate branches predicts
 > exactly zero — **2.32× the 3σ bar**, retaining 91.6% of
 > the exact 0.2632, with the sign pattern and relative magnitudes tracking
 > prediction across all eight clock readings (shape correlation 0.85). **A
@@ -472,7 +472,7 @@ either. A Page–Wootters clock earns its quality by spending that budget on
 itself. **No correlation magnitude can therefore serve as a shared temporal
 reference between two good clocks** — which is not a limitation of this
 apparatus but a property of the observable class, and it is the reason this
-programme stops here rather than proposing a fourteenth magnitude. The full
+program stops here rather than proposing a fourteenth magnitude. The full
 argument, executable, is
 [`docs/COMPANION_RESULT.md`](docs/COMPANION_RESULT.md).
 
@@ -481,7 +481,7 @@ Aharonov–Anandan geometric phase depends on the path traced in projective
 Hilbert space rather than on the instantaneous state, and is
 reparameterisation-invariant by construction — the invariance a time shared
 between clocks of different rates would require, and the one property no
-observable in this programme has. Whether it too is on the budget is open, and
+observable in this program has. Whether it too is on the budget is open, and
 is the specified next run.
 
 Every certification limit above was found by this program's **own
@@ -889,7 +889,7 @@ Page–Wootters universe. No teleportation/advantage/supremacy claims.
 
 Two boundaries specific to the later runs, since they invite the most
 over-reading. **IBM-7 and IBM-9 are not gravitational time dilation.** There is
-no metric, no `G`, no `c`; the rate ratios are programmed, dimensionless
+no metric, no `G`, no `c`; the rate ratios are programd, dimensionless
 circuit parameters. Realistic gravitational dilation between two terrestrial
 clocks is of order `10⁻¹⁰` — eight orders of magnitude below this hardware's
 floor. What IBM-9 measures is the *interference mechanism* that quantum time

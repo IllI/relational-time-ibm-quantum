@@ -122,7 +122,7 @@ rather than the threshold being moved.
 
 The conditional signal is sampled at only d points, so α and d−α alias
 exactly: at d=4, α=1 is indistinguishable from α=3. A first fit scanning to
-α=3 returned 2.998 for a programmed α=1.0 — the alias, not bad data. **A
+α=3 returned 2.998 for a programd α=1.0 — the alias, not bad data. **A
 d-state clock resolves a rate ratio only within the Nyquist range α ≤ d/2.**
 
 ---

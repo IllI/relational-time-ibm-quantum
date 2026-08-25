@@ -32,7 +32,7 @@ Circuit: H(A), CX(A,Sa), CRY(2mu, Sa, B), CX(B,Sa). Three CX-equivalents --
 shallower than IBM-11 and far below IBM-8's fatal depth.
 
 IS THE TRADE-OFF CONTINGENT? Asked before designing the run, per the standing
-rule this programme acquired by spending IBM-6 and IBM-8 on a quantity fixed by
+rule this program acquired by spending IBM-6 and IBM-8 on a quantity fixed by
 construction.
 
   NO, for ideal states. Coffman-Kundu-Wootters gives
