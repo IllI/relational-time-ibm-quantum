@@ -1,0 +1,142 @@
+# Analogy stress test
+
+Every analogy in the description is load-bearing, because the reader is assumed
+to have no background. A bad one does not merely fail to help, it actively
+teaches something false. This file names each claim the text has to carry, tests
+each candidate analogy against it, and records exactly where each one breaks.
+
+The newspaper analogy failed this test after publication rather than before it.
+That is the reason this file exists.
+
+## The claims that need carrying
+
+| | claim |
+|---|---|
+| C1 | Page-Wootters: the total state is static, and ordering comes from correlation between its parts |
+| C2 | Classical correlation versus entanglement: a pre-existing property you have not looked at yet, versus no fact of the matter until you look |
+| C3 | Two coupled clocks acquire a shared rate belonging to neither, visible in a measurement on one of them alone |
+| C4 | That shared rate is blind to entanglement: decouple the pair and it vanishes, though the entanglement remains |
+| C5 | Monogamy: correlation is a finite budget and no clock spends the same portion twice |
+| C6 | The three-part history cannot be taken apart at any seam |
+
+## Verdicts
+
+### Film reel, for C1 — KEEP, but it must not touch the quantum content
+
+Carries the essential shape: nothing is happening to the reel, every frame
+exists at once, the frames are ordered, and each records what its neighbours
+contain.
+
+**Where it breaks.** A reel implies a projector and a direction of play.
+Page-Wootters has no arrow at all; the evolution is unitary and reversible, and
+the history state carries no preferred direction. A reel is also entirely
+classical, so it cannot explain why entanglement is needed for any of this.
+
+**Judgement.** Safe as long as it is used only for *static plus ordering*, and
+the quantum distinction is made immediately afterwards by a different device.
+The current text does exactly that, so no change.
+
+### Gloves in boxes, for C2 — KEEP, but it has a real gap
+
+Carries the distinction correctly: a glove is already left or right when it is
+packed, and entanglement is the case where it is not.
+
+**Where it breaks, and this one matters.** The glove story contains no
+*measurement choice*. You open the box and find out which glove it is; there is
+only one question to ask. But the entire finding of this work is that no single
+measurement configuration can certify anything, and that the boundary lives in
+relationships between measurements that cannot be performed at once. The glove
+story as told cannot reach that, because it has only one question in it.
+
+**Recommended fix.** Give the gloves a second property, so there is a choice of
+question. Suppose each box can be asked either "left or right?" or "what colour?"
+but answering one destroys the chance to ask the other. Ordinary gloves have both
+properties waiting regardless of which you ask. Entangled pairs give perfectly
+correlated answers to whichever pairing you choose, and no assignment of
+pre-existing properties reproduces all the pairings at once. That is the actual
+content of the three defeats, and the current text asserts it without an image
+to hold it.
+
+### Two coupled oscillators, for C3 — ADD, with the correspondence stated carefully
+
+Two pendulums on a shared beam, or two tuning forks on one bench: couple them and
+the pair rings at frequencies neither had alone, with energy moving between them.
+That is the phenomenon of C3, in a system anyone has watched.
+
+**Where it breaks, verified numerically rather than assumed.** It is tempting to
+claim this is *the same mathematics* rather than an analogy. In the
+near-resonance envelope description it is exactly that: the two-by-two
+avoided-crossing eigenproblem gives the identical splitting formula, matching the
+two-clock result to machine precision. But in the raw displacement equations a
+mechanical spring couples *squared* frequencies, and the splittings then do not
+agree at all (0.77 against 0.82 at one coupling, 0.78 against 0.94 at another).
+
+**Judgement.** Describe the *phenomenon* (a coupled pair rings at frequencies
+neither one has alone) and never assert formula identity. The phenomenon is true
+in both; the formula is true only in one regime.
+
+### The editing floor, for C6 and C4 — ADOPT, but not for C3
+
+Two cameras film one event; an editor triangulates a three-dimensional
+reconstruction from the concurrent footage. Does that model have footage of its
+own?
+
+**No, and the question is the right one to ask.** The reconstruction exists only
+in the relationship between the two streams. It has no frames, no camera, no
+independent record. It carries real information that neither stream held alone,
+namely depth and geometry. And it cannot be divided back into "camera A's share"
+and "camera B's share", because the depth is not in either one; it is in their
+registration to each other. That is C6, and it is a better image for
+irreducibility than anything currently in the text.
+
+It also carries C4 cleanly. Lose the synchronisation between the cameras and the
+reconstruction is simply gone, while both streams remain perfectly intact. That
+is exactly what happens when a coupled pair is decoupled: the shared rate
+disappears, and the entanglement it never reported does not.
+
+**Where it breaks, and this is the dangerous part.** A triangulated model is
+*computed*. It is an inference the editor performs. The shared rate in C3 is not
+inferred at all; it is physically present and directly measurable on one clock.
+A reader who takes "no footage of its own" to mean "not really there" has learned
+the exact opposite of the result. So the editing floor must not be used for C3.
+Use it for irreducibility and for disappearance on decoupling, where "exists only
+in the relationship" is precisely correct.
+
+### I Ching hexagrams, for C1 — RECOMMEND AGAINST, on physics grounds
+
+The structural fit is real and worth acknowledging. Sixty-four hexagrams form a
+fixed, static configuration space; nothing ever happens to the set. A reading
+selects a configuration, and moving lines relate it to another configuration. The
+ordering comes from relationships among configurations rather than from any clock
+outside them. That is genuinely the Page-Wootters shape, and more precisely so
+than a film reel, which needs a projector.
+
+**Where it breaks, and it is not a matter of taste.** A moving-line reading is
+*directed*: this hexagram is becoming that one. Page-Wootters has no such arrow.
+The dynamics is unitary and reversible, and the history state does not
+distinguish a direction. Importing a reading that flows from one state to another
+smuggles in a time arrow the physics does not contain, which is a substantive
+error rather than a stylistic one. Notably, the phrasing that raised the idea
+carried exactly that verb: *"it would flow from one state to another"*. The flow
+is the part the mathematics does not have.
+
+**The secondary cost is real too.** Divination connotation invites a numerology
+dismissal in a record whose credibility rests entirely on conservative claiming,
+and the piece already spends one Eastern-philosophy token on the Linji epigraph.
+That one works because it is about *method*, killing your own result, and makes
+no claim about physics. A second one, this time load-bearing for the physical
+explanation, changes what the first one signals.
+
+**Judgement.** Keep it out of the record. It is a good private intuition and a
+poor public analogy.
+
+## Summary of recommended changes to v5
+
+1. Extend the gloves with a second question, so measurement choice has an image.
+   This closes the only real gap.
+2. Add a coupled-oscillator sentence for the shared-rate result, describing the
+   phenomenon and not claiming formula identity.
+3. Use the editing floor for the three-part irreducibility result, stated so that
+   "exists only in the relationship" cannot be misread as "merely calculated".
+4. Leave the film reel alone.
+5. Do not use the I Ching.
