@@ -143,6 +143,58 @@ the exact opposite of the result. So the editing floor must not be used for C3.
 Use it for irreducibility and for disappearance on decoupling, where "exists only
 in the relationship" is precisely correct.
 
+### Two parents and a child, for C3, C4, C5 and the restoration - ADOPT
+
+Proposed after the wind-up clocks were correctly criticised for reaching C2 and
+nothing else. They explain whether agreement was arranged in advance, and stop.
+They say nothing about a shared moment, what it costs, or why clocks at
+different rates cannot share one. This reaches all of that.
+
+**The mapping, and it is unusually complete.** Two people, each with their own
+rhythm. Making and raising a child creates something that is neither of them,
+draws continuously on both, and costs each of them capacity they had before.
+When the child is grown the two resume their own rhythms, but neither is who
+they were, and they are bound to each other in a way they were not before.
+
+**Checked quantitatively rather than admired.** Two clocks begin fully coherent
+and unentangled, at 1.0000 and 1.0000 with entanglement 0. Couple them and each
+falls to 0.8882 while entanglement rises to 0.4594. Decouple, and both numbers
+freeze exactly there: 0.8882 and 0.4594 at every later time checked, out to
+twenty units. The cost is symmetric, it is real, and it is permanent. Neither
+clock ever recovers what the shared period took.
+
+**What it reaches that nothing else in the text does.**
+
+- The shared moment belongs to neither party and exists only while they are
+  joined, which is the coupled-rate result.
+- It is paid for out of both, which is the budget rule, and the payment is
+  measured above rather than asserted.
+- After separation each returns to its own rhythm, which is the blindness
+  result: the shared tempo vanishes from the reading while the entanglement it
+  never reported stays.
+- Two people whose lives run on different schedules never spontaneously fall
+  into step, and only a deliberate commitment forces a common rhythm at a cost
+  to both. That is the commensurability result and the restoration calculation,
+  in one image.
+
+**Where it breaks, and it must be said in the text.** Taken literally, a child
+who grows into an independent person implies the experiment creates a third
+system that persists. It does not. The shared mode exists only while the two are
+coupled and is simply gone afterwards. What survives separation is not a third
+clock but a permanent change in the pair: less individual coherence, and an
+entanglement that was not there before.
+
+**The repair is one clause, and it improves the analogy.** The child is the
+shared period itself, not a third clock. What persists once it ends is the bond,
+not the child as a separate object. Stated that way the image is exactly right,
+including the part that matters most: the two are permanently altered by having
+shared time, and cannot return to who they were.
+
+**Judgement.** The strongest analogy proposed for this text. It covers four
+results where every other image covers one. It goes near the budget rule rather
+than at the front, since the wind-up clocks already carry the correlation
+distinction and this one is about what sharing costs.
+
 ### Meshing gears, for the commensurability result — ADD, and it is exact
 
 This entry exists because the earlier draft of this file missed that the
