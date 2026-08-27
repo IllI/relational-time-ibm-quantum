@@ -36,7 +36,48 @@ classical, so it cannot explain why entanglement is needed for any of this.
 the quantum distinction is made immediately afterwards by a different device.
 The current text does exactly that, so no change.
 
-### Gloves in boxes, for C2 — KEEP, but it has a real gap
+### Gloves in boxes, for C2 — RETIRED, for the same reason the newspaper was
+
+This entry originally said KEEP with a fixable gap. That was wrong, and the
+reason it was wrong is the same failure the newspaper had, which should have
+been caught by noticing the pattern rather than by being told twice.
+
+Gloves carry the classical-versus-entangled distinction correctly in isolation.
+The problem is that they are not the subject. The reader is asked to hold gloves
+in mind, follow an argument about gloves, and then translate the conclusion back
+to clocks unaided. Worse, the translation does not actually work: the question
+"how does a glove in a box explain shared time, or two clocks evolving together,
+or a rate-ratio experiment" has no good answer, because a glove has no tempo, no
+rate, and nothing to share. The image explains entanglement in general while the
+text needs entanglement in clocks.
+
+Adding a second question to the boxes, which this file previously recommended,
+made it worse rather than better. It bolted an apparatus of colours and
+destroyed-alternatives onto an image that was already off-subject, so the reader
+now had two unfamiliar things to track instead of one.
+
+**Replaced with two clocks, which is the subject.** Two wind-up clocks set
+together agree because each had a definite reading the whole time and the
+agreement was arranged in advance. The strange version is two clocks with no
+reading at all until one is looked at, not hidden and not unknown but absent,
+which nonetheless always agree when read. That distinction is the same one the
+gloves carried, stated in the objects the paper is actually about, and it reaches
+something the gloves could not: if neither clock has a reading of its own, then
+"what time is it" is not a question about one clock but only about the pair,
+which is what relational time means here.
+
+**The measurement-choice point no longer needs an image.** With the clocks in
+place it can simply be said: the two cases are identical from any single
+measurement, and come apart only when measurements that cannot both be made are
+compared. That is a statement about the experiment rather than about a metaphor,
+and it hands directly to the three defeats that follow.
+
+**The rule this leaves behind.** An analogy for this text has to be built from
+clocks, or from something that has a rate. If it does not have a rate it cannot
+reach the results that matter, and it will fail exactly where the newspaper and
+the gloves failed.
+
+### Gloves in boxes, original entry, superseded
 
 Carries the distinction correctly: a glove is already left or right when it is
 packed, and entanglement is the case where it is not.
