@@ -102,6 +102,46 @@ the exact opposite of the result. So the editing floor must not be used for C3.
 Use it for irreducibility and for disappearance on decoupling, where "exists only
 in the relationship" is precisely correct.
 
+### Meshing gears, for the commensurability result — ADD, and it is exact
+
+This entry exists because the earlier draft of this file missed that the
+program had already measured a rate-ratio result, in the dilation run, two
+weeks before the coupled-rate runs. The two are different experiments and both
+belong in the text.
+
+That run set two clocks to a rate ratio and asked whether the joint constraint
+*closes*, meaning the pair returns to its starting configuration. It closes at
+0.98 to 1.00 when the ratio is a whole number and collapses to 0.58 to 0.74 when
+it is not, with the ratio itself recovered to within 0.008 at every setting.
+
+**Two meshing gears carry this exactly.** Two wheels turning at different speeds
+return to the same relative alignment only when their rates stand in a whole
+number ratio. At any other ratio they never repeat. That is not an approximation
+of the result; it is the result, since over one cycle of the first clock the
+second advances by the ratio and comes back to its start only for whole numbers.
+
+**Why it matters more than any other image here.** The physical reading in the
+run's own record is that two clocks at different gravitational potentials have a
+generically irrational rate ratio, and therefore admit no exact joint cyclic
+constraint at all. Stationarity of the kind certified elsewhere in this work is a
+property of clocks whose rates happen to be commensurate, not a generic feature
+of clocks running at different rates. For a reader who arrived thinking about
+relativity, that is the sentence that connects the two subjects honestly, and it
+is currently missing from the description.
+
+**The scope discipline must come with it.** The run's own record states that no
+gravity, metric or physical constant is simulated, that the ratio is a
+dimensionless programmable number, and that realistic gravitational dilation sits
+roughly eight orders of magnitude below the hardware noise floor, so only the
+mechanism is demonstrated. Any mention of gravity in the description has to carry
+that qualification in the same breath, or it becomes the overclaim this whole
+program exists to avoid.
+
+**Do not merge this with the coupled-oscillator entry.** Meshing gears are about
+two *independent* rates and whether they realign. Coupled pendulums are about two
+*interacting* oscillators acquiring new shared frequencies. Different runs,
+different physics, adjacent images, and conflating them would misdescribe both.
+
 ### I Ching hexagrams, for C1 — RECOMMEND AGAINST, on physics grounds
 
 The structural fit is real and worth acknowledging. Sixty-four hexagrams form a
@@ -132,11 +172,17 @@ poor public analogy.
 
 ## Summary of recommended changes to v5
 
-1. Extend the gloves with a second question, so measurement choice has an image.
-   This closes the only real gap.
-2. Add a coupled-oscillator sentence for the shared-rate result, describing the
-   phenomenon and not claiming formula identity.
-3. Use the editing floor for the three-part irreducibility result, stated so that
+1. **Add the commensurability result, which the description omits entirely.**
+   This is the largest gap, larger than any analogy question. It is the run that
+   speaks most directly to a reader who came in thinking about relativity, and it
+   is measured rather than argued. Carry its scope qualification verbatim.
+2. Extend the gloves with a second question, so measurement choice has an image.
+   This closes the only real gap among the analogies already present.
+3. Add a meshing-gears sentence for the commensurability result. It is exact
+   rather than approximate.
+4. Add a coupled-oscillator sentence for the shared-rate result, describing the
+   phenomenon and never claiming formula identity.
+5. Use the editing floor for the three-part irreducibility result, stated so that
    "exists only in the relationship" cannot be misread as "merely calculated".
-4. Leave the film reel alone.
-5. Do not use the I Ching.
+6. Leave the film reel alone.
+7. Do not use the I Ching.
