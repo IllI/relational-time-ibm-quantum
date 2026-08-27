@@ -33,9 +33,13 @@ generates concurrence 0.52 to 0.72, and the monogamy result says where that come
 from. A shared cycle between mismatched clocks is purchasable, and the currency
 is the coherence that made each one a clock.
 
-**The gloves now have a second question**, so incompatible measurement settings
-have an image rather than being asserted. That was the only real gap among the
-analogies already present.
+**The gloves are retired entirely**, not repaired. They failed the same way the
+newspaper did: correct in isolation, but not the subject, so the reader has to
+translate back to clocks unaided and the translation does not work. A glove has
+no rate and nothing to share, so it cannot reach shared time, coupled evolution
+or the rate-ratio result. The distinction is now made with two wind-up clocks,
+which is what the paper is about, and the measurement-choice point is simply
+stated rather than dressed in an image. See `docs/ANALOGY_STRESS_TEST.md`.
 
 **Not used:** the I Ching, on the grounds recorded in
 `docs/ANALOGY_STRESS_TEST.md`, though see the note there about the
@@ -243,8 +247,8 @@ their <em>rates</em> instead of their correlation strengths. The rates that
 appeared belonged to neither clock individually: a genuinely shared tempo,
 visible in a measurement on one clock alone, following a formula with no
 adjustable parameters that fit the data more than two hundred times better than
-any description without the coupling. No pair of pre-packed gloves produces a
-tempo that neither box contained. But a companion test then showed that the same
+any description without the coupling. No pair of clocks wound in advance ticks
+at a rate neither one was wound to. But a companion test then showed that the same
 reading is blind to entanglement. Prepare a pair with substantial, independently
 confirmed entanglement, decouple them, and the reading becomes indistinguishable
 from a lone clock that was never entangled with anything. So the books have two
