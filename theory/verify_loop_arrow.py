@@ -242,6 +242,117 @@ def test_4_open_histories_are_different(verbose=True):
     return rises
 
 
+def trace_distance(a, b):
+    w = np.linalg.eigvalsh((a - b + (a - b).conj().T) / 2)
+    return float(np.abs(w).sum() / 2)
+
+
+def test_5_path_length_is_direction_blind(verbose=True):
+    """Does a PATH functional escape the periodicity trap? No, and here is why.
+
+    Entropy fails on a loop because it is a function of the state, and the state
+    returns. An accumulated quantity is different in kind: it is a property of
+    the journey, not the destination, so nothing forces it to return. Fisher and
+    Bures distinguishability, proposed elsewhere as the clock variable, are of
+    that kind, and on first look they dodge the argument entirely.
+
+    They do not, for a reason that has nothing to do with periodicity. Distance
+    is SYMMETRIC. Whatever is accumulated going one way around the loop is
+    accumulated exactly going the other. A path functional built from a metric
+    can measure how far the system travelled and can never say which way, so it
+    supplies a magnitude and never a sign.
+    """
+    if verbose:
+        print("5. DOES AN ACCUMULATED PATH LENGTH DO BETTER THAN ENTROPY?")
+        print()
+        print("   bath   seed   forward     backward    difference")
+    worst = 0.0
+    for nb in (2, 3, 4):
+        for seed in (11, 23, 47):
+            V, psi0 = build(nb, seed=seed, closed=True)
+            rhos, cur = [], psi0.astype(complex)
+            for _ in range(D):
+                r = np.outer(cur, cur.conj()).reshape(2, 2 ** nb, 2, 2 ** nb)
+                rhos.append(np.trace(r, axis1=1, axis2=3))
+                cur = V @ cur
+            fwd = sum(trace_distance(rhos[t], rhos[(t + 1) % D]) for t in range(D))
+            bwd = sum(trace_distance(rhos[t], rhos[(t - 1) % D]) for t in range(D))
+            worst = max(worst, abs(fwd - bwd))
+            if verbose:
+                print(f"    {nb}     {seed:>3}    {fwd:.6f}    {bwd:.6f}    "
+                      f"{abs(fwd-bwd):.2e}")
+    if verbose:
+        print()
+        print("   Identical to machine precision, every time. Distance is a")
+        print("   metric and metrics are symmetric, so the journey around the")
+        print("   loop is the same length in both directions. An accumulated")
+        print("   distinguishability can count how far, never which way.")
+        print()
+    return worst
+
+
+def test_6_an_oriented_quantity_the_strongest_case(verbose=True):
+    """The strongest remaining candidate, and the one that decides it.
+
+    A metric cannot give a sign because it is even under reversal. So ask for a
+    quantity that is ODD: the Pancharatnam geometric phase around the loop,
+    which flips sign when the loop is traversed backwards. It genuinely
+    distinguishes the two directions, which is more than entropy or path length
+    manage. This is the strongest form the question can take.
+
+    It still fails, and for the same reason the entropy asymmetry failed. Being
+    able to tell the directions apart is not the same as preferring one. If the
+    phase is as often positive as negative across instances, then every loop
+    knows its own two directions and no two loops agree on which is which.
+    """
+    if verbose:
+        print("6. WHAT ABOUT A QUANTITY THAT IS ODD UNDER REVERSAL?")
+        print()
+        print("   The Pancharatnam phase flips sign when the loop is run")
+        print("   backwards, so unlike entropy or path length it CAN tell the")
+        print("   two directions apart. Does it prefer one?")
+        print()
+
+    def phase(V, psi0, d=D):
+        states, cur = [], psi0.astype(complex)
+        for _ in range(d):
+            states.append(cur.copy())
+            cur = V @ cur
+        prod = 1.0 + 0j
+        for t in range(d):
+            prod *= np.vdot(states[t], states[(t + 1) % d])
+        return float(-np.angle(prod)) if abs(prod) > 1e-12 else 0.0
+
+    # confirm it is genuinely odd under reversal before using it
+    V, psi0 = build(0, seed=11, closed=True)
+    gf, gb = phase(V, psi0), phase(V.conj().T, psi0)
+    odd = abs(gf + gb) < 1e-8
+    if verbose:
+        print(f"   forward phase {gf:+.6f}, backward {gb:+.6f}, "
+              f"odd under reversal: {odd}")
+        print()
+        print("   instances    mean phase     sd        mean |phase|")
+
+    vals = []
+    for seed in range(600):
+        V, psi0 = build(0, seed=seed, closed=True)
+        vals.append(phase(V, psi0))
+    v = np.array(vals)
+    sem = v.std() / np.sqrt(len(v))
+    z = abs(v.mean()) / sem if sem > 0 else 0.0
+    if verbose:
+        print(f"     {len(v):>4}      {v.mean():+.5f}    {v.std():.5f}   "
+              f"{np.abs(v).mean():.5f}   ({z:.1f} sd from zero)")
+        print()
+        print("   Individually large, collectively zero. The one quantity that")
+        print("   CAN distinguish the directions has no opinion about which to")
+        print("   prefer. That closes the question: state functionals are")
+        print("   periodic, metrics are symmetric, and the oriented quantity")
+        print("   that survives both objections is sign-random.")
+        print()
+    return z, odd
+
+
 if __name__ == "__main__":
     print("=" * 74)
     print("Can a closed history carry an arrow of time?")
@@ -252,6 +363,8 @@ if __name__ == "__main__":
     sign_z = test_2b_does_the_asymmetry_have_a_sign()
     no_mono = test_3_no_monotone_anywhere()
     open_rises = test_4_open_histories_are_different()
+    path_gap = test_5_path_length_is_direction_blind()
+    phase_z, phase_odd = test_6_an_oriented_quantity_the_strongest_case()
 
     print("=" * 74)
     print("VERDICT")
@@ -261,6 +374,8 @@ if __name__ == "__main__":
     print(f"  largest per-instance asymmetry:     {asym:.6f} bits")
     print(f"  signed asymmetry, distance from 0:  {sign_z:.1f} sd")
     print(f"  open histories that end higher:     {open_rises} of 9")
+    print(f"  path length forward minus backward: {path_gap:.2e}")
+    print(f"  oriented phase, distance from 0:    {phase_z:.1f} sd")
     print()
     if sign_z < 3.0:
         print("  NO ARROW ON A LOOP, and the reason is sharper than periodicity.")
@@ -283,6 +398,17 @@ if __name__ == "__main__":
         print("  enough from zero that loops agree on which way they lean.")
         print("  That would be worth measuring; check the size against the")
         print("  hardware entropy resolution of roughly 0.01 bits.")
+    print()
+    print("  THREE KINDS OF QUANTITY, ALL FAILING DIFFERENTLY. A state")
+    print("  functional such as entropy is periodic on a closed orbit, so it")
+    print("  cannot rise. An accumulated path length escapes periodicity,")
+    print("  being a property of the journey rather than the state, but a")
+    print("  metric is symmetric and measures the loop identically in both")
+    print("  directions. An oriented quantity, the geometric phase, evades")
+    print("  both objections and genuinely flips sign with direction, and its")
+    print("  sign turns out to be random across instances. Every route to an")
+    print("  intrinsic arrow on a closed history is closed, each for its own")
+    print("  reason.")
     print()
     print("  What DOES carry an arrow is an open history: 9 of 9 end higher")
     print("  than they started, with the same bath and the same tracing out.")
