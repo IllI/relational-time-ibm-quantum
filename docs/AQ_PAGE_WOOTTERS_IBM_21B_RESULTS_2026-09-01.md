@@ -65,7 +65,13 @@ rather than on being flat. It is a measured upward step in a quantity theory say
 increase, so it belongs in the record rather than in a footnote. Quantified, it
 is exactly what shot noise predicts and nothing more:
 
-
+```
+ the step                          +0.0085 = 0.95 sd
+ qubit 2 relaxation rank           1 of 20, the slowest in the set
+ the 5-to-10 us step, all qubits   median true drop 0.0337 = 3.8 sd,
+                                   the weakest of all six steps
+ upward steps in the whole survey  1 of 120
+```
 
 It is the smallest-signal step, on the smallest-signal qubit, off by one standard
 deviation. Resolving whether it is real would need sd <= 0.0028, which is about
