@@ -12,11 +12,12 @@ with the v1.4.0 release only.
 writing sample: counted cycles, the body as a clock, short plain sentences. The
 results are unchanged and every number is the archived one.
 
-**New material.** The arrow survey (twenty qubits, every one settling toward the
-ground state, entropy rising and then falling). Reported honestly as a post-hoc
-reading of a run whose pre-registered gate was the wrong quantity; a re-run with
-the right gate is specified in `docs/AQ_PAGE_WOOTTERS_IBM_21B_RUN_SPEC.md` and
-not yet executed. The "closing the loop" paragraph is corrected: the cyclic
+**New material.** The arrow survey: twenty qubits, every one settling toward the
+ground state, entropy rising and then falling. The first run gated on the wrong
+quantity and failed; the re-run pre-registered trace distance to the ground state
+and passed all four gates, 20 of 20, with the direction standing before any
+readout correction. Both runs are in the record and the failed gates stay failed.
+See `docs/AQ_PAGE_WOOTTERS_IBM_21B_RESULTS_2026-09-01.md`. The "closing the loop" paragraph is corrected: the cyclic
 history state was already built and certified on one preparation (IBM-10), so
 the loop is closed and the open direction is now the arrow.
 
@@ -291,8 +292,9 @@ qubits made the whole trip before my first sample and read as flat, which is how
 I found out. The arrow points toward rest, not toward disorder, and near the end
 those are opposite directions. I record that gate as failed, because it was
 written wrong, and the correct reading as post-hoc, because it was found after.
-The re-run with the right quantity is specified and costs twenty-nine seconds.
-It has not been done yet.</p>
+The re-run with the right quantity took twenty-nine seconds. It was done, and
+it held, twenty of twenty, with the direction standing before any correction was
+applied.</p>
 
 <p>What was achieved is narrower than showing that time itself emerges from
 entanglement, and more than programming another toy clock. Apparent evolution,

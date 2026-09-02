@@ -1,0 +1,28 @@
+{
+ "backend": "ibm_marrakesh",
+ "jobs": [
+  {
+   "job_id": "dabmakgc4p7c738k7ml0",
+   "metrics": {
+    "caller": "qiskit_ibm_runtime~sampler.py",
+    "qiskit_version": "qiskit_ibm_runtime-0.47.0,qiskit-2.4.1*,qiskit_aer-0.17.2",
+    "timestamps": {
+     "created": "2026-09-01T23:52:50.788524Z",
+     "finished": "2026-09-02T00:04:42.721782Z",
+     "running": "2026-09-02T00:03:51.382922Z"
+    },
+    "bss": {
+     "seconds": 35
+    },
+    "usage": {
+     "quantum_seconds": 35,
+     "seconds": 35,
+     "status": "complete"
+    }
+   }
+  }
+ ],
+ "calibration": {
+  "last_update_date": "2026-09-01 15:11:30-05:00"
+ }
+}
