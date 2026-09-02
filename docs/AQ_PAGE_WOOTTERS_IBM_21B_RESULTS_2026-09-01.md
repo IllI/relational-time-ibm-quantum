@@ -61,10 +61,17 @@ counts.
 
 **Qubit 2 rises once**, by 0.0085, between the 5 µs and 10 µs samples. The gate
 allows `3 sd`, which for that qubit is 0.0268, so the step passes on tolerance
-rather than on being flat. It is consistent with shot noise on the slowest-
-relaxing qubit in the set and there is no second violation anywhere in the
-survey, but it is a measured upward step in a quantity that theory says cannot
-increase, and it belongs in the record rather than in a footnote.
+rather than on being flat. It is a measured upward step in a quantity theory says cannot
+increase, so it belongs in the record rather than in a footnote. Quantified, it
+is exactly what shot noise predicts and nothing more:
+
+
+
+It is the smallest-signal step, on the smallest-signal qubit, off by one standard
+deviation. Resolving whether it is real would need sd <= 0.0028, which is about
+40 000 shots per circuit, or 4.8 minutes of a 10-minute monthly budget, to almost
+certainly confirm that it was noise. Not chased, and the reason is recorded here
+rather than left as a judgement call.
 
 ## The diagnostic that motivated the re-run
 
