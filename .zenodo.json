@@ -1,89 +1,89 @@
 {
-  "title": "Measuring the Quantum Signature of Relational Time on Superconducting Hardware",
-  "upload_type": "software",
-  "description": "<p>An experimental program testing whether <em>relational time</em> &mdash; time defined by correlations between a clock and the rest of a system rather than by an external parameter &mdash; leaves a measurable quantum signature distinguishable from its classical mimic.</p><p><strong>Fifteen pre-registered runs</strong> on IBM Quantum Heron processors (<code>ibm_marrakesh</code>, <code>ibm_fez</code>), 77 jobs, 1480 circuits of raw counts with server-side provenance and backend calibration for every run and zero empty calibration records.</p><ul><li><strong>IBM-0</strong>: the conditional-evolution signal usually cited as &ldquo;time from entanglement&rdquo; is reproduced by a classical clock control to within shot noise; the clock-marginal coherence witness is not, scales with clock dimension, and vanishes at a structural null. Replicated across two devices.</li><li><strong>IBM-1</strong>: the witness has a measured decoherence threshold following a power law in the clock-record overlap; conditional evolution survives at R&sup2; &ge; 0.94 at every coupling strength, including where the witness has collapsed &mdash; apparent temporal dynamics outliving its own quantum signature.</li><li><strong>IBM-2</strong>: that witness is necessary but <em>not sufficient</em> &mdash; a coherent clock&ndash;system product state with zero entanglement scores 1.9&ndash;4.2&times; higher on it.</li><li><strong>IBM-3</strong>: the joint-readout replacement fails the same way (a separable mixture scores 1.7&times; higher), and a two-line theorem shows no functional of a single local product-basis measurement setting can certify clock&ndash;system entanglement.</li><li><strong>IBM-4</strong>: a multi-setting fidelity witness does certify it &mdash; F = 0.9419 (d=4) and 0.8829 (d=8) against a derived separable bound of 0.5, with bootstrap 95% confidence intervals clearing the bound outright and both adversarial states correctly rejected by the same measurement.</li><li><strong>IBM-5</strong>: the global state is <em>stationary</em> &mdash; invariant under the joint clock-shift-plus-evolution but not under either factor alone nor the mismatched pairing (44&ndash;167&sigma; at d=4) &mdash; and the operator that makes it stationary is the same one generating its conditional dynamics.</li><li><strong>IBM-6, IBM-8</strong>: reported as failures. Both spent shots measuring a quantity fixed by construction; published unclosed, and the source of the standing preflight rule that governs every later run.</li><li><strong>IBM-7, IBM-9</strong>: a hardware-measured commensurability condition for exact cycle closure of a finite cyclic clock, and coherent superposition of two programd relational rates producing interference of 0.2411 where every classical rate mixture predicts exactly zero.</li><li><strong>IBM-10</strong>: entangled, stationary as a ray, and internally evolving measured on a <em>single</em> preparation in a single job &mdash; the mechanism's actual content, rather than three properties of three states.</li><li><strong>IBM-11</strong>: the marginal witness does not merely fail to certify entanglement &mdash; it runs backwards. Swept from a product state to a Bell pair, witness and CHSH anti-correlate at r = -0.9573, and the witness-maximising state produces no Bell violation at all (CHSH 1.8605, below the classical bound).</li><li><strong>IBM-12</strong>: what shared relational time costs. Moving a clock's entanglement partner from its own system to a second clock, clock quality trades against synchronisability at r = -0.9833 with <em>both endpoints reaching exactly zero</em> &mdash; a clock maximally entangled with its own system has no measurable correlation with any other clock. At the balance point neither pair violates Bell.</li><li><strong>IBM-13</strong>: two genuine d=4 clocks, each driving its own system, coupled clock-to-clock. Both pairs stay certified against the separable bound through nu = 0.65 and fail at 0.80 -- a measured bound on how much mutual readability two good clocks can afford, with the foreign clock already reading the other's system at V = 0.65-0.71 inside the certified window. Run twice: the first job drifted across 20 physical qubits, the second pinned the layout to 6 with the two arms depth-symmetric, and the window and crossover reproduce on different qubits. The first job's Gate 5 passed and the second's failed at 0.0612 against a 0.061 threshold; per pre-registration the foreign-clock claim was withdrawn on that job.</li><li><strong>IBM-14</strong>: what that failure was. The mimic had been a RECONSTRUCTION of the ideal distribution, so it carried no decoherence while the real state did -- a nearly constant multiplicative bias of 1.11-1.21, not a failure of classical reproducibility. Replaced by a mimic that is not a reconstruction: the same state with the clock dephased in its computational basis, which drives negativity across (clock : rest) to EXACTLY zero while leaving the measured distribution and V unchanged. Dephasing is Rz(pi) averaged over sign combinations, and Rz is virtual on IBM hardware, so the mimic runs the identical circuit at identical depth through identical decoherence -- depth-matched by construction rather than by correction. It reproduces the history arm at every coupling (TVD 0.007-0.017 against a 0.022 threshold fixed before submission), while the reconstructed arm reproduces the old pathology at four times the TVD. The foreign-clock amplitude is therefore confirmed NON-CERTIFYING by a provably separable state: the observable lives in the clock's pointer basis and is invariant under dephasing there, which is IBM-3's theorem stated physically.</li></ul><p><strong>The two closing runs close a class.</strong> IBM-11 measures the P = 0 slice of the Jakob-Bergou complete complementarity relation (Phys. Rev. A 68, 022107, 2003); IBM-12 measures Coffman-Kundu-Wootters monogamy (Phys. Rev. A 61, 052306, 2000). Both identities are standard and neither is claimed here &mdash; but they are the same conserved unit, spent once against a clock's own local coherence and once against every partner other than its own system, and depolarizing noise never creates headroom in either. A Page-Wootters clock earns its quality by spending that budget on itself, so <strong>no correlation magnitude can serve as a shared temporal reference between two good clocks</strong> &mdash; a property of the observable class, not a limitation of this apparatus. What the budget does not cover is quantities that are not magnitudes: the Aharonov-Anandan geometric phase depends on the path in projective Hilbert space and is reparameterisation-invariant, which is the invariance a time shared between clocks of different rates would require. Whether it too is on the budget is open and is the specified next run.</p><p>Also archived: the preceding cross-datacenter TPU telemetry experiments (disciplined nulls, with the raw 128 Hz streams), the synthetic Page-Wootters / D-LinOSS simulation campaign from which the hypothesis and the measurement-diversity certification standard originate, and a Bose-Einstein-condensate entropic-time bridge that failed its pre-registered gate.</p><p>Every limitation was found by this program's own pre-registered adversarial controls. All raw shot counts, pre-registrations, and server-side provenance (job IDs, calibration snapshots) are archived; every analysis reproduces from counts without IBM access.</p><p><strong>Claim boundary:</strong> nothing here claims that time in nature is emergent, tests quantum gravity or the Wheeler-DeWitt equation, or realizes a physical Page-Wootters universe. The history state is engineered by externally timed gates, the clock/system split is imposed rather than derived, the certification is device-dependent, and the clock is 2-5 qubits. Endpoints measured at exactly zero are statements about correlation between engineered registers, not about simultaneity in nature.</p><p>Simulation phase supported by Google TPU Research Cloud; hardware phase by the IBM Quantum Open Plan.</p>",
-  "creators": [
-    {
-      "name": "O'Neill, Kevin"
-    }
-  ],
-  "license": "mit",
-  "access_right": "open",
-  "version": "1.4.0",
-  "language": "eng",
-  "keywords": [
-    "quantum information",
-    "Page-Wootters mechanism",
-    "relational time",
-    "emergent time",
-    "quantum reference frames",
-    "entanglement witness",
-    "fidelity witness",
-    "decoherence",
-    "IBM Quantum",
-    "superconducting qubits",
-    "pre-registration",
-    "reproducibility",
-    "state-space models",
-    "D-LinOSS",
-    "TPU",
-    "complementarity",
-    "monogamy of entanglement",
-    "concurrence",
-    "CHSH",
-    "Bell inequality",
-    "geometric phase",
-    "quantum clock synchronization"
-  ],
-  "related_identifiers": [
-    {
-      "identifier": "https://github.com/IllI/relational-time-ibm-quantum",
-      "relation": "isSupplementTo",
-      "resource_type": "software",
-      "scheme": "url"
-    },
-    {
-      "identifier": "https://github.com/IllI/twisted-spin-ptm",
-      "relation": "references",
-      "resource_type": "software",
-      "scheme": "url"
-    },
-    {
-      "identifier": "10.1103/PhysRevD.27.2885",
-      "relation": "cites",
-      "resource_type": "publication-article",
-      "scheme": "doi"
-    },
-    {
-      "identifier": "10.1103/PhysRevA.89.052122",
-      "relation": "cites",
-      "resource_type": "publication-article",
-      "scheme": "doi"
-    },
-    {
-      "identifier": "10.1103/PhysRevLett.92.087902",
-      "relation": "cites",
-      "resource_type": "publication-article",
-      "scheme": "doi"
-    },
-    {
-      "identifier": "10.1103/PhysRevA.68.022107",
-      "relation": "cites",
-      "scheme": "doi",
-      "resource_type": "publication-article"
-    },
-    {
-      "identifier": "10.1103/PhysRevA.61.052306",
-      "relation": "cites",
-      "scheme": "doi",
-      "resource_type": "publication-article"
-    },
-    {
-      "identifier": "https://github.com/IllI/relational-entanglement-network",
-      "relation": "references",
-      "scheme": "url",
-      "resource_type": "software"
-    }
-  ],
-  "notes": "Simulation phase (synthetic Page-Wootters / D-LinOSS campaign and CHRONOS telemetry collection) supported by Google TPU Research Cloud, grant window 2026-04-21 to 2026-06-21, extended one month on the time-emergence thesis. Hardware phase used the IBM Quantum Open Plan and no TRC resources. The views expressed are those of the author and do not reflect the official policy or position of IBM, the IBM Quantum team, or Google."
+ "title": "Measuring the Quantum Signature of Relational Time on Superconducting Hardware",
+ "upload_type": "software",
+ "description": "<p>Page and Wootters proposed in 1983 that time need not be a background parameter: a closed, globally static quantum state divided into a clock and a system yields, on conditioning, an ordered sequence of system states that behaves exactly like evolution. The hypothesis tested here is that this relational time carries a signature which genuinely requires entanglement, and which no classical correlation can imitate. This is the second of three related studies. The first derives and measures the one-axis-twisting interaction that strontium optical lattice clocks produce naturally between their atoms, and demonstrates teleportation on the same hardware; the third extends the present results from clock pairs to networks.</p>\n<p>The method was adversarial. On Google's TPU Research Cloud, exact simulation, tensor-network models, and a learned damped oscillatory model (D-LinOSS) were used to construct the strongest classical imitation of every candidate signature before any quantum hardware was spent. The learned model never beat simpler estimators, and once mistook classical electrical noise for a quantum signal; that failure fixed the governing rule. A learned pattern can locate where something interesting is happening but can never certify that it is quantum. Only measurements that a classical model provably cannot reproduce were then executed on a publicly accessible superconducting processor, on a free tier of roughly ten minutes of machine time a month.</p>\n<p>Three plausible signatures were disproven. Apparent evolution of a system conditioned on a clock is reproduced by a deliberately unentangled clock. Coherence between clock readings is exceeded 4.2-fold by a purpose-built zero-entanglement state. Joint clock-and-system statistics from one measurement configuration are beaten 1.7-fold by an unentangled mixture. The general lesson is that outcomes from any single configuration can always be reproduced by some unentangled state, so no single-configuration statistic certifies relational time. The quantum boundary lives only in relationships between measurements that cannot be performed at the same time.</p>\n<p>Measured across incompatible configurations, the boundary is crossed. History-state fidelity reaches 0.9419 and 0.8829 against a ceiling of 0.5 that binds every unentangled state, with adversarial controls below it. A cyclic history, whose last clock reading is adjacent to its first, exhibits all three defining properties on one preparation: global return under matched clock-shift and system-evolution at fidelity 0.9014, collapse to 0.02 when the pairing is reversed, and reconstruction of the system's own evolution from the conditioned slices. A three-part history, clock plus two interacting halves, reaches 0.8814 against a 0.5 cap for any state in which even one participant is separable, so relational time in this construction is one quantum object with no separable seam.</p>\n<p>Four structural facts follow. Clocks running at different rates share an exact cycle only when the rate ratio is a whole number, closure 0.98 to 1.00 against 0.58 to 0.74 otherwise, so clocks at different gravitational potentials generically share no cycle at all; an interaction of the right strength restores one, at a price. The price is a budget: a clock's entanglement with its own system and its entanglement with a second clock trade nearly point for point, coherence falling to 0.888 as mutual entanglement rises to 0.459, and neither recovers on decoupling. Coupled clocks display a shared tempo belonging to neither, visible on one clock alone and fitting a parameter-free formula two hundred times better than any uncoupled description. That same reading is blind to stored entanglement, so what is locally visible is present coupling, never correlation history.</p>\n<p>The direction of time is not in the construction. The mirror-image history closes as well as the original, and coupling or rotating clocks changes no invariant. Whether a closed history could carry an intrinsic arrow was settled negatively three ways: state functionals such as entropy are periodic on a loop because the last reading is the first; accumulated distinguishability, proposed elsewhere as a Fisher-information clock, escapes periodicity but is built from a symmetric distance and reads the same in both directions; and the geometric phase, which does flip sign under reversal, points each way equally across instances. An open history with the same environment gains entropy every time. Closure and direction cannot be had together, and this is a scope boundary for the entropy-as-clock program of Weberszpil and Sotolongo-Costa, whose monotonicity theorem describes an open trajectory approaching saturation.</p>\n<p>The arrow that hardware does exhibit is therefore environmental, and it was measured as such. Twenty independent qubits move monotonically toward the ground state, twenty of twenty, with the direction present before readout correction. Entropy is the wrong monotone for this process: at millikelvin the resting state is pure, so entropy rises and returns while distance from equilibrium falls throughout. A gate written on entropy failed and stands as failed; the pre-registered replacement passed.</p>\n<p>The conclusion is narrower than time emerging from entanglement and larger than another toy clock. Sequence, local coherence, and single-configuration correlation are classically reproducible. What survives is a clock and system certified inseparable; a closed history that stands still as a whole and evolves inside; a shared tempo that reports coupling but not stored entanglement; a budget rule pricing synchrony in coherence; a three-part history with no separable seam; and a demonstration that the construction correctly locates the arrow of time outside itself. No gravity, metric, or physical constant enters. What remains open is certifying an arrow inside an open history's own conditioned slices, to the same standard, on hardware.</p>",
+ "creators": [
+  {
+   "name": "O'Neill, Kevin"
+  }
+ ],
+ "license": "mit",
+ "access_right": "open",
+ "version": "1.4.0",
+ "language": "eng",
+ "keywords": [
+  "quantum information",
+  "Page-Wootters mechanism",
+  "relational time",
+  "emergent time",
+  "quantum reference frames",
+  "entanglement witness",
+  "fidelity witness",
+  "decoherence",
+  "IBM Quantum",
+  "superconducting qubits",
+  "pre-registration",
+  "reproducibility",
+  "state-space models",
+  "D-LinOSS",
+  "TPU",
+  "complementarity",
+  "monogamy of entanglement",
+  "concurrence",
+  "CHSH",
+  "Bell inequality",
+  "geometric phase",
+  "quantum clock synchronization"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "https://github.com/IllI/relational-time-ibm-quantum",
+   "relation": "isSupplementTo",
+   "resource_type": "software",
+   "scheme": "url"
+  },
+  {
+   "identifier": "https://github.com/IllI/twisted-spin-ptm",
+   "relation": "references",
+   "resource_type": "software",
+   "scheme": "url"
+  },
+  {
+   "identifier": "10.1103/PhysRevD.27.2885",
+   "relation": "cites",
+   "resource_type": "publication-article",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1103/PhysRevA.89.052122",
+   "relation": "cites",
+   "resource_type": "publication-article",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1103/PhysRevLett.92.087902",
+   "relation": "cites",
+   "resource_type": "publication-article",
+   "scheme": "doi"
+  },
+  {
+   "identifier": "10.1103/PhysRevA.68.022107",
+   "relation": "cites",
+   "scheme": "doi",
+   "resource_type": "publication-article"
+  },
+  {
+   "identifier": "10.1103/PhysRevA.61.052306",
+   "relation": "cites",
+   "scheme": "doi",
+   "resource_type": "publication-article"
+  },
+  {
+   "identifier": "https://github.com/IllI/relational-entanglement-network",
+   "relation": "references",
+   "scheme": "url",
+   "resource_type": "software"
+  }
+ ],
+ "notes": "Research supported with Cloud TPUs from Google's TPU Research Cloud, whose grant carried the entire simulation phase (2026-04-21 to 2026-06-21, extended one month). The quantum hardware phase used a free public access tier and no TRC resources. This work does not claim that time in nature is emergent, does not test quantum gravity, and does not realize a physical Page-Wootters universe: the history states are engineered on two to five qubits. No data from an atomic clock laboratory was used, and no protocol here has been executed in one. The measured arrow of time is set by a dilution refrigerator, not by gravity."
 }
