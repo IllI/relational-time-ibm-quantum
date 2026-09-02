@@ -19,7 +19,10 @@ and passed all four gates, 20 of 20, with the direction standing before any
 readout correction. Both runs are in the record and the failed gates stay failed.
 See `docs/AQ_PAGE_WOOTTERS_IBM_21B_RESULTS_2026-09-01.md`. The "closing the loop" paragraph is corrected: the cyclic
 history state was already built and certified on one preparation (IBM-10), so
-the loop is closed and the open direction is now the arrow.
+the loop is closed. The arrow inside a closed loop is now settled too,
+and negatively: no state functional, no accumulated distance and no
+oriented quantity supplies one. The closing paragraphs state that trade
+and name what is actually left open.
 
 **The balloon** carries the companion paper's teleportation and, deflating slowly,
 the arrow. **Pure ASCII, no formulae, no headers inside the description.** The
@@ -311,11 +314,28 @@ outside all of it in the apparatus, one direction that every clock obeys because
 something colder is pulling.</p>
 
 <p>Time is relative. That is not Einstein and it is not quantum physics, it is
-what the word means. The open direction now is whether the arrow the refrigerator
-supplies can be made to belong to the clocks instead, by giving the history
-somewhere large and varied enough to lose information into, and whether that can
-be certified to the same standard used here. It is a well-posed question in
-exactly this framework.</p>
+what the word means. I left a question open a moment ago, whether the arrow the
+refrigerator supplies could be made to belong to the clocks instead by giving the
+history somewhere large and varied enough to lose information into. It has an
+answer now, and for a history that closes the answer is no. Anything read off the
+state, entropy included, is periodic on a loop, because the last reading is the
+first. Anything accumulated along the journey escapes that trap, but it is built
+out of a distance, and a distance is the same in both directions, so it counts
+how far and never which way. That leaves a quantity that flips sign when the loop
+is run backwards, which genuinely does tell the two directions apart, and across
+six hundred loops it pointed each way about equally often. Three routes, three
+different reasons, all shut.</p>
+
+<p>What does carry a direction is a history that does not close. Same bath, same
+discarding, drop only the requirement that it come back to its start, and it ends
+higher than it began every time. So the trade is forced rather than incidental. A
+history can close on itself with no beginning, or it can have a direction, and
+not both. This work built and certified the first kind, which is why the arrow it
+went on to measure sits in the refrigerator, outside the clocks, exactly where the
+construction says it has to sit. What is still open needs hardware rather than
+calculation. An open history ought to carry an arrow in its own conditional
+slices rather than borrowed from the apparatus, and nothing here has certified
+one to the standard the rest of this work used.</p>
 
 <p>The entire effort ran on donated tensor-processor time and roughly ten minutes
 a month of free public quantum hardware. No privileged access, no purpose-built
