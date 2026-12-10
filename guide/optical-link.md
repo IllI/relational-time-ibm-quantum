@@ -12,4 +12,10 @@ A light wave has a rhythm. Its *phase* tells you where it is in that cycle. If t
 
 **Report back.** Return correct messages per pass, useful bits per second, lost signals, resource costs and uncertainty across held-out passes. Measure entanglement on separate preparations. Split out a link repo when a second team can replay its baseline and the optical team has a feasible way to collect synchronized phase and loss records.
 
-[See what a quantum memory must preserve](coherent-sensing.md) · [Connect a measurement to a receipt](transfers.md) · [Program overview](../README.md)
+## The longer-term ambition
+
+Imagine a telescope holding one member of an entangled pair while a receiving station holds the other. In a teleportation experiment the telescope would combine its share with a prepared input and send its measurement outcomes over an ordinary communications channel. The station could then use those outcomes to recover the input state. The receiver must wait for that message. Ground-to-satellite teleportation has a published precedent. Our proposed return link adds different requirements, including preparing the shared pairs, storing them through the delay and checking the state that arrives. [Ground-to-satellite experiment](https://arxiv.org/abs/1707.00934) · [Teleportation protocol](https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/entanglement-in-action/quantum-teleportation)
+
+A flight proposal would need to identify an astronomical measurement that benefits from sending its quantum state to another site. The comparison is a telescope that completes the measurement onboard and radios its answer. The deciding figures would be the science precision per observing hour and the number of verified transfers per pass, including unsuccessful attempts.
+
+[Previous · Preserve light for measurement](coherent-sensing.md) · [How results report back](results.md) · [Program overview](../README.md)

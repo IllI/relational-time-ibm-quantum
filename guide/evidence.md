@@ -4,7 +4,11 @@ The chapters describe a proposed program. Here are the sources behind its premis
 
 ## Hardware and simulation
 
-The host project studied programmed clock states on superconducting hardware. Its public IBM-10 archive contains the test definition, counts, analysis and provenance. The archived fidelity estimate is approximately 0.9014 for that preparation. A separate November clock-message run on IBM Marrakesh gave 84.78–85.78% joint single-shot accuracy at the designated clock tick across four block/family combinations. Its independent entanglement-witness criterion passed. The test of equivalence between local readouts remained unresolved. The November numbers are an author-reported aggregate from a separate local archive. IBM-10 is independently inspectable here. [IBM-10 preregistration](../results/hardware/ibm10/ibm10_prereg.json) · [IBM-10 result](../results/hardware/ibm10/ibm10_results.json) · [Companion channel research](https://github.com/IllI/twisted-spin-ptm)
+The host project studied programmed clock states on superconducting hardware. Its public IBM-10 archive contains the test definition, counts, analysis and provenance. The archived fidelity estimate is approximately 0.9014 for that preparation. [IBM-10 preregistration](../results/hardware/ibm10/ibm10_prereg.json) · [IBM-10 result](../results/hardware/ibm10/ibm10_results.json) · [Companion channel research](https://github.com/IllI/twisted-spin-ptm)
+
+## November clock message
+
+A separate November clock-message run on IBM Marrakesh gave 84.78–85.78% joint single-shot accuracy at the designated clock tick across four block/family combinations. Its independent entanglement-witness criterion passed. The test of equivalence between local readouts remained unresolved. The November numbers are an author-reported aggregate from a separate local archive.
 
 ## Two-frame simulation
 

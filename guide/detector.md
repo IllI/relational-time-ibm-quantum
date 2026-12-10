@@ -17,4 +17,4 @@ A *transmon* is a superconducting electrical circuit whose energy states can be 
 
 **Report back.** Deliver a calibration curve and a small table of event times, energy estimates, uncertainty and instrument flags. The recorder program can test the table immediately. A detector repo earns its own research directive when a lab, operating band, reference detector and calibration dataset have been identified.
 
-[Store and return the event table](recorder.md) · [Explore a measurement that needs preserved phase](coherent-sensing.md) · [Program overview](../README.md)
+[Previous · Verify a transfer](transfers.md) · **[Next · Preserve light for measurement](coherent-sensing.md)** · [Program overview](../README.md)

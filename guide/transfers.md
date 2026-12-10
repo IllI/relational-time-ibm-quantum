@@ -19,4 +19,4 @@ flowchart TD
 
 **Report back.** Publish a sample envelope, signed receipt, independent verifier and timing breakdown. Test changed bytes, an incorrect recipient, an expired grant, a repeated authorization and an unavailable IBM worker. A service repo can split out when two implementations agree on the fixtures and measurements establish how much the receipt costs in time and resources.
 
-[Follow an exposure through the recorder](recorder.md) · [Explore the circuit behind the measurement](optical-link.md) · [Program overview](../README.md)
+[Previous · Recover an exposure](recorder.md) · **[Next · Calibrate a photon detector](detector.md)** · [Program overview](../README.md)

@@ -14,9 +14,9 @@ flowchart LR
 | --- | --- | --- |
 | [Onboard recorder](recorder.md) | Telescope software and ground-data team | Exact recovery and early science delivery across an interrupted contact |
 | [Trusted transfers](transfers.md) | Security and API engineers | Encrypted file, signed records and independent verification |
-| [Optical link](optical-link.md) | Quantum networking and optics team | Paired phase/loss replay with an equal-resource baseline |
 | [Transmon detector](detector.md) | Detector physicist and calibration lab | Event table with measured dark counts, efficiency and energy response |
 | [Coherent instrument](coherent-sensing.md) | Instrument scientist and cryogenics team | A sensitivity comparison including interface loss and memory decay |
+| [Optical link](optical-link.md) | Quantum networking and optics team | Paired phase/loss replay with an equal-resource baseline |
 
 ## What a result should contain
 

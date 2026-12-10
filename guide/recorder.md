@@ -16,8 +16,10 @@ flowchart TD
 
 ![Actual TPU output, left to right: 32-by-32 target symbol, reconstructed symbol and pixel error for the static-difference method.](media/two-frame-result.png)
 
+NASA gives approximately 1.4 terabytes per day for the Roman downlink. At the quoted peak rate of 500 megabits per second, that volume takes about 6.2 hours to transmit. This is the scale that motivates the ground replay. [NASA ground-segment figures](https://science.nasa.gov/blogs/roman/2026/09/25/nasas-roman-team-confirms-ground-stations-receiving-data/)
+
 **First experiment.** Take one detector’s worth of a simulated Roman exposure, keep the instrument flags and metadata, and replay a missed ground contact. Compare a standard lossless compressor, a simple difference encoder and our candidate. Count the reference image, model and residual bytes needed by the ground decoder. Keep an exact-recovery path for the full exposure. For an early catalog, check the recovered brightnesses and the faint stars it missed against known sources. Hold out whole pointings when comparing methods. [Roman simulation products](https://spacetelescope.github.io/roman_notebooks/markdown/simulated-data.html) · [CCSDS lossless coding standard](https://ccsds.org/publications/allpubs/entry/3215/)
 
 **Report back.** Deliver a replayable exposure, a ground decoder and a figure of stored bytes over time. Report the peak storage demand, time to first useful result, time to complete delivery and science errors. The proposed `telescope-telemetry-bench` repo can stand alone once another team can reproduce the round trip and its baseline.
 
-[Verify the delivered file](transfers.md) · [See the detector that could supply event records](detector.md) · [Program overview](../README.md)
+**[Next · Verify a transfer](transfers.md)** · [Program overview](../README.md)

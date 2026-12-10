@@ -22,4 +22,4 @@ A *coherent memory* must preserve the relationship between parts of a wave until
 
 **Report back.** Publish sensitivity at fixed false-alarm rate, useful measurements per observing hour and the memory lifetime and power needed. A coherent-instrument repo can begin when the team has chosen one observable, wavelength and physical interface with a realistic calibration plan. A future flight proposal must show which operation requires a programmable processor and whether simpler optics achieve the same science return.
 
-[Compare energy detection](detector.md) · [Explore optical transmission](optical-link.md) · [Program overview](../README.md)
+[Previous · Calibrate a photon detector](detector.md) · **[Next · Explore an entangled-photon link](optical-link.md)** · [Program overview](../README.md)
