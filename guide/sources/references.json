@@ -1,0 +1,1109 @@
+[
+  {
+    "topic": "observations",
+    "title": "Accessing JWST Data - JWST User Documentation",
+    "url": "https://jwst-docs.stsci.edu/accessing-jwst-data",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "observations",
+    "title": "Atmospheric Reconnaissance of TRAPPIST-1 f with JWST NIRISS SOSS: No Evidence for the Transit Light Source Effect",
+    "url": "https://zenodo.org/records/14501417",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "observations",
+    "title": "Ground Systems - NASA Science",
+    "url": "https://science.nasa.gov/mission/roman-space-telescope/ground-systems/",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "observations",
+    "title": "Observatory - Technical - NASA Science",
+    "url": "https://science.nasa.gov/mission/roman-space-telescope/observatory-technical/",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "observations",
+    "title": "NASA Completes Spacecraft to Transport, Support Roman Space Telescope - NASA",
+    "url": "https://www.nasa.gov/missions/roman-space-telescope/nasa-completes-spacecraft-to-transport-support-roman-space-telescope/",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "observations",
+    "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope - NASA",
+    "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "models",
+    "title": "Oscillatory State-Space Models",
+    "url": "https://arxiv.org/abs/2410.03943",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "models",
+    "title": "Learning to Dissipate Energy in Oscillatory State-Space Models",
+    "url": "https://arxiv.org/abs/2505.12171",
+    "discussions": [
+      "DIII-D and D-LinOSS",
+      "Integrating quantum architectures"
+    ]
+  },
+  {
+    "topic": "models",
+    "title": "GitHub - jaredbmit/damped-linoss: Oscillatory State-Space Models · GitHub",
+    "url": "https://github.com/jaredbmit/damped-linoss",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "models",
+    "title": "STABILITY OF ALGEBRAIC NEURAL NETWORKS TO SMALL PERTURBATIONS",
+    "url": "https://alejandroparadamayorga.com/wp-content/uploads/2020/12/conf_paper.pdf",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "models",
+    "title": "Algebraic Neural Networks: Stability to Deformations",
+    "url": "https://arxiv.org/abs/2009.01433",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "models",
+    "title": "Convolutional Filters and Neural Networks With Noncommutative Algebras",
+    "url": "https://ieeexplore.ieee.org/abstract/document/10183724",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "models",
+    "title": "Fundamental Limits of Transferability and Equivariance in Algebraic Signal Models I: Finite Dimensions",
+    "url": "https://arxiv.org/abs/2609.36106",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "models",
+    "title": "Lie Algebra Canonicalization: Equivariant Neural Operators under arbitrary Lie Groups",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/056521a35eacd9d2127b66a7d3c499c5-Abstract-Conference.html",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "models",
+    "title": "Quantum State-Space Machines: A Channel-Based Framework for Learning, Memory, and Quantum Advantage",
+    "url": "https://doi.org/10.21203/rs.3.rs-8392476/v1",
+    "discussions": [
+      "DIII-D and D-LinOSS",
+      "Integrating quantum architectures"
+    ]
+  },
+  {
+    "topic": "models",
+    "title": "Quantum State-Space Machines: A Channel-Based Framework for Learning, Memory, and Quantum Advantage",
+    "url": "https://sciety.org/articles/activity/10.21203/rs.3.rs-8392476/v1",
+    "discussions": [
+      "DIII-D and D-LinOSS",
+      "Integrating quantum architectures"
+    ]
+  },
+  {
+    "topic": "models",
+    "title": "Feedback-Driven Quantum Reservoir Computing for Time-Series Analysis",
+    "url": "https://doi.org/10.1103%2FPRXQuantum.5.040325",
+    "discussions": [
+      "DIII-D and D-LinOSS",
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "models",
+    "title": "Feedback-Driven Quantum Reservoir Computing for Time-Series Analysis",
+    "url": "https://doi.org/10.1103/PRXQuantum.5.040325",
+    "discussions": [
+      "DIII-D and D-LinOSS",
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "models",
+    "title": "Quantum machine learning for time series: a review and case study of a unifying hybrid pipeline",
+    "url": "https://link.springer.com/article/10.1140/epjqt/s40507-026-00610-y",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "models",
+    "title": "From tensor-network quantum states to tensorial recurrent neural networks",
+    "url": "https://doi.org/10.1103/PhysRevResearch.5.L032001",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "models",
+    "title": "From tensor-network quantum states to tensorial recurrent neural networks",
+    "url": "https://journals.aps.org/prresearch/abstract/10.1103/PhysRevResearch.5.L032001",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "models",
+    "title": "Quantum autoencoders for efficient compression of quantum data",
+    "url": "https://arxiv.org/abs/1612.02806",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "models",
+    "title": "Quantum autoencoders for efficient compression of quantum data",
+    "url": "https://iopscience.iop.org/article/10.1088/2058-9565/aa8072",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "models",
+    "title": "Quantum Convolutional Neural Networks",
+    "url": "https://arxiv.org/abs/1810.03787",
+    "discussions": [
+      "DIII-D and D-LinOSS",
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "models",
+    "title": "Realizing quantum convolutional neural networks on a superconducting quantum processor to recognize quantum phases",
+    "url": "https://www.nature.com/articles/s41467-022-31679-5",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "models",
+    "title": "A Lie algebraic theory of barren plateaus for deep parameterized quantum circuits",
+    "url": "https://www.nature.com/articles/s41467-024-49909-3",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "models",
+    "title": "Characterizing barren plateaus in quantum ansätze with the adjoint representation",
+    "url": "https://www.nature.com/articles/s41467-024-49910-w",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "models",
+    "title": "Demonstration of robust and efficient quantum property learning with shallow shadows",
+    "url": "https://www.nature.com/articles/s41467-025-57349-w",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "models",
+    "title": "Quantum reservoir computing implementation on coherently coupled quantum oscillators",
+    "url": "https://www.nature.com/articles/s41534-023-00734-4",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "models",
+    "title": "Quantum reservoir computing induced by controllable damping",
+    "url": "https://www.nature.com/articles/s41534-026-01229-8",
+    "discussions": [
+      "DIII-D and D-LinOSS",
+      "Integrating quantum architectures"
+    ]
+  },
+  {
+    "topic": "models",
+    "title": "Experimental memory control in continuous-variable optical quantum reservoir computing",
+    "url": "https://www.nature.com/articles/s41566-026-01880-9",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "models",
+    "title": "Predicting chaotic dynamics on NISQ hardware with quantum reservoir networks",
+    "url": "https://www.nature.com/articles/s42005-026-02652-1",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "detectors",
+    "title": "Superconducting quasiparticle-amplifying transmon: A qubit-based sensor for meV-scale phonons and single terahertz photons",
+    "url": "https://doi.org/10.1103/PhysRevApplied.22.054009",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "detectors",
+    "title": "Superconducting quasiparticle-amplifying transmon: A qubit-based sensor for meV-scale phonons and single terahertz photons",
+    "url": "https://journals.aps.org/prapplied/abstract/10.1103/PhysRevApplied.22.054009",
+    "discussions": [
+      "Space quantum computers",
+      "Integrating quantum architectures"
+    ]
+  },
+  {
+    "topic": "detectors",
+    "title": "A First Demonstration of the SQUAT Detector Architecture: Direct Measurement of Resonator-Free Charge-Sensitive Transmons",
+    "url": "https://arxiv.org/abs/2601.16261",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "detectors",
+    "title": "Superconducting Sensors",
+    "url": "https://dmqis.stanford.edu/research/superconducting-sensors",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "detectors",
+    "title": "SQUATs",
+    "url": "https://dmqis.stanford.edu/research/superconducting-sensors/squats",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "detectors",
+    "title": "Demonstrating Single Photon Counting with Kinetic Inductance Detectors from 3.8 to 25 $\\mu$m",
+    "url": "https://arxiv.org/abs/2602.22970",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "detectors",
+    "title": "A 25-micrometer Single-Photon-Sensitive Kinetic Inductance Detector",
+    "url": "https://doi.org/10.1103/PhysRevX.14.041005",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "detectors",
+    "title": "A 25-micrometer Single-Photon-Sensitive Kinetic Inductance Detector",
+    "url": "https://journals.aps.org/prx/abstract/10.1103/PhysRevX.14.041005",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "detectors",
+    "title": "Irreversible Qubit-Photon Coupling for the Detection of Itinerant Microwave Photons",
+    "url": "https://journals.aps.org/prx/abstract/10.1103/PhysRevX.10.021038",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "detectors",
+    "title": "Quantum non-demolition detection of an itinerant microwave photon",
+    "url": "https://www.nature.com/articles/s41567-018-0066-3",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "detectors",
+    "title": "5. Resolve",
+    "url": "https://heasarc.gsfc.nasa.gov/docs/xrism/proposals/POG/Resolve.html",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "detectors",
+    "title": "On-Orbit Performance of the Adiabatic Demagnetization Refrigerator on XRISM",
+    "url": "https://ntrs.nasa.gov/citations/20240005931",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "detectors",
+    "title": "Superconducting Materials and Devices",
+    "url": "https://microdevices.jpl.nasa.gov/capabilities/superconducting-devices/",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "detectors",
+    "title": "Continuous Sub-Kelvin Cooling from an Adiabatic Demagnetization Refrigerator",
+    "url": "https://ntrs.nasa.gov/citations/20180006705",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "detectors",
+    "title": "Sub-Kelvin Cooling Systems for Quantum Computers",
+    "url": "https://ntrs.nasa.gov/citations/20190027529",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "detectors",
+    "title": "SQMS Home",
+    "url": "https://sqms.fnal.gov/",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "detectors",
+    "title": "Synchronous detection of cosmic rays and correlated errors in superconducting qubit arrays",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12254487/",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "detectors",
+    "title": "NIST Study Probes the Damaging Effects of Radiation on Qubits | NIST",
+    "url": "https://www.nist.gov/news-events/news/2024/11/nist-study-probes-damaging-effects-radiation-qubits",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "detectors",
+    "title": "NASA Selects Far-Infrared Telescope as First in New Mission Class - NASA",
+    "url": "https://www.nasa.gov/news-release/nasa-selects-far-infrared-telescope-as-first-in-new-mission-class/",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "detectors",
+    "title": "NASA Selects Far-Infrared Telescope as First in New Mission Class - NASA",
+    "url": "https://www.nasa.gov/news-release/nasa-selects-far-infrared-telescope-as-first-in-new-mission-class/?trk=article-ssr-frontend-pulse_little-text-block",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "interfaces",
+    "title": "Longer-Baseline Telescopes Using Quantum Repeaters",
+    "url": "https://doi.org/10.1103/PhysRevLett.109.070503",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "interfaces",
+    "title": "Longer-Baseline Telescopes Using Quantum Repeaters",
+    "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.109.070503",
+    "discussions": [
+      "Space quantum computers"
+    ],
+    "cited_url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.109.070503%5C"
+  },
+  {
+    "topic": "interfaces",
+    "title": "Optical Interferometry with Quantum Networks",
+    "url": "https://doi.org/10.1103/PhysRevLett.123.070504",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "interfaces",
+    "title": "Optical Interferometry with Quantum Networks",
+    "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.123.070504",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "interfaces",
+    "title": "Eliminating photon transport in long-baseline optical interferometry using quantum memories",
+    "url": "https://arxiv.org/abs/2608.10078",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "interfaces",
+    "title": "Enhancing Optical Imaging via Quantum Computation",
+    "url": "https://doi.org/10.1103/s94k-929p",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "interfaces",
+    "title": "Enhancing Optical Imaging via Quantum Computation",
+    "url": "https://journals.aps.org/prxquantum/abstract/10.1103/s94k-929p",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "interfaces",
+    "title": "Quantum assisted approach | Quantum Astrometry",
+    "url": "https://www.quantastro.bnl.gov/references/quantum-assisted-approach",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "interfaces",
+    "title": "Terahertz-mediated microwave-to-optical transduction",
+    "url": "https://doi.org/10.1103/PhysRevA.109.042409",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "interfaces",
+    "title": "Terahertz-mediated microwave-to-optical transduction",
+    "url": "https://journals.aps.org/pra/abstract/10.1103/PhysRevA.109.042409",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "interfaces",
+    "title": "Low-noise, high efficiency microwave-to-optics quantum transduction",
+    "url": "https://arxiv.org/abs/2612.12646",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "interfaces",
+    "title": "Quantum Entanglement between Optical and Microwave Photonic Qubits",
+    "url": "https://doi.org/10.1103/PhysRevX.14.031055",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "interfaces",
+    "title": "Quantum Entanglement between Optical and Microwave Photonic Qubits",
+    "url": "https://journals.aps.org/prx/abstract/10.1103/PhysRevX.14.031055",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "interfaces",
+    "title": "Memory-assisted multimode microwave-to-optical transduction",
+    "url": "https://www.nature.com/articles/s41467-026-77057-3",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "interfaces",
+    "title": "A 1-km photonic link connecting superconducting circuits in two dilution refrigerators",
+    "url": "https://www.nature.com/articles/s41566-026-01866-7",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "interfaces",
+    "title": "Coherent control of a superconducting qubit using light",
+    "url": "https://www.nature.com/articles/s41567-025-02812-0",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "interfaces",
+    "title": "Superconducting qubit to optical photon transduction",
+    "url": "https://www.nature.com/articles/s41586-020-3038-6",
+    "discussions": [
+      "Space quantum computers",
+      "Integrating quantum architectures"
+    ]
+  },
+  {
+    "topic": "links",
+    "title": "Deep Space Optical Communications (DSOC) | NASA Jet Propulsion Laboratory (JPL)",
+    "url": "https://www.jpl.nasa.gov/missions/deep-space-optical-communications-dsoc/",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "links",
+    "title": "Laser Communications Relay Demonstration (LCRD) Overview - NASA",
+    "url": "https://www.nasa.gov/missions/tech-demonstration/laser-communications-relay-demonstration-lcrd-overview/",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "links",
+    "title": "Satellite-based entanglement distribution over 1200 kilometers",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28619937/",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "links",
+    "title": "Ground-to-satellite quantum teleportation",
+    "url": "https://www.nature.com/articles/nature23675",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "links",
+    "title": "Superdense coding | IBM Quantum Learning",
+    "url": "https://eu-de.quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/entanglement-in-action/superdense-coding",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "links",
+    "title": "Quantum teleportation | IBM Quantum Learning",
+    "url": "https://quantum.cloud.ibm.com/learning/en/courses/basics-of-quantum-information/entanglement-in-action/quantum-teleportation",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "links",
+    "title": "Time-resolved certification of frequency-bin entanglement over multi-mode channels",
+    "url": "https://www.nature.com/articles/s41534-026-01183-5",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "links",
+    "title": "Boeing Lab Tests Mark Major Step Toward Space-Based Quantum Network",
+    "url": "https://boeing.mediaroom.com/news-releases-statements?item=131679",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "links",
+    "title": "Sat-DQC - ESA RNC: Resilience, Navigation and Connectivity",
+    "url": "https://resilience.esa.int/archives/projects/sat-dqc",
+    "discussions": [
+      "Space quantum computers"
+    ]
+  },
+  {
+    "topic": "plasma",
+    "title": "Code Structure - DRBX",
+    "url": "https://drbx.readthedocs.io/en/latest/code_structure/",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "plasma",
+    "title": "Drift-Wave Turbulence - DRBX",
+    "url": "https://drbx.readthedocs.io/en/latest/drift_wave_turbulence/",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "plasma",
+    "title": "GitHub - uwplasma/DRBX: Drift-Reduced Braginskii Solver in JAX · GitHub",
+    "url": "https://github.com/uwplasma/drbx",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "plasma",
+    "title": "CGYRO — GACODE 1.0 documentation",
+    "url": "https://gafusion.github.io/doc/cgyro.html",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "plasma",
+    "title": "Theory — GKX  documentation",
+    "url": "https://gkx.readthedocs.io/en/stable/theory.html",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "plasma",
+    "title": "Simulating background shear ﬂow in local gyrokinetic simulations",
+    "url": "https://infoscience.epfl.ch/server/api/core/bitstreams/f163a1a9-2420-41a7-89c2-43366590cbbf/content",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "plasma",
+    "title": "Field-Aligned Interpolation for Semi-Lagrangian Gyrokinetic Simulations",
+    "url": "https://link.springer.com/article/10.1007/s10915-017-0509-5",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "plasma",
+    "title": "Constructing field-aligned coordinate systems for gyrokinetic simulations of tokamaks in X-point geometries",
+    "url": "https://www.cambridge.org/core/journals/journal-of-plasma-physics/article/constructing-fieldaligned-coordinate-systems-for-gyrokinetic-simulations-of-tokamaks-in-xpoint-geometries/EE845BD875F18DF3125D38A870FA6324",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "plasma",
+    "title": "Hamiltonian flows and symplectic maps — Lagrangian Descriptors",
+    "url": "https://champsproject.github.io/lagrangian_descriptors/content/chapter1_2.html",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "plasma",
+    "title": "Positivity Preservation and Advection Algorithms with Applications to Edge Plasma Turbulence",
+    "url": "https://epubs.siam.org/doi/10.1137/120888053",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "plasma",
+    "title": "Enstrophy non-conservation and the forward cascade of energy in two-dimensional electrostatic magnetized plasma turbulence",
+    "url": "https://www.cambridge.org/core/journals/journal-of-plasma-physics/article/enstrophy-nonconservation-and-the-forward-cascade-of-energy-in-twodimensional-electrostatic-magnetized-plasma-turbulence/F9BB2E368B03A898EB322D0E5134C098",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "plasma",
+    "title": "Physics-Constrained Generative Adversarial Networks for 3D Turbulence",
+    "url": "https://arxiv.org/abs/2212.00217",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "plasma",
+    "title": "GKFieldFlow: A Spatio-Temporal Neural Surrogate for Nonlinear Gyrokinetic Turbulence",
+    "url": "https://arxiv.org/abs/2601.02614",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "plasma",
+    "title": "GyroSwin: 5D Surrogates for Gyrokinetic Plasma Turbulence Simulations",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/465b2ad312b00ce81ee7ff27488bf61d-Abstract-Conference.html",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "plasma",
+    "title": "A generative artificial intelligence framework for long-time plasma turbulence simulations",
+    "url": "https://www.osti.gov/pages/servlets/purl/2997724",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "plasma",
+    "title": "Validation of first-principles turbulence simulation in diverted negative triangularity on DIII-D",
+    "url": "https://meetings-archive.aps.org/dpp/2025/pi03/2/",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "plasma",
+    "title": "Validation of first-principles turbulence simulation in diverted negative triangularity plasmas on DIII-D",
+    "url": "https://pubs.aip.org/aip/pop/article/33/10/103901/3406003/Validation-of-first-principles-turbulence",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "verification",
+    "title": "Elaboration and Compilation",
+    "url": "https://lean-lang.org/doc/reference/latest/Elaboration-and-Compilation/",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ],
+    "cited_url": "https://lean-lang.org/doc/reference/latest/////Elaboration-and-Compilation/"
+  },
+  {
+    "topic": "verification",
+    "title": "Axioms",
+    "url": "https://lean-lang.org/doc/reference/latest/Axioms",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "verification",
+    "title": "Propositions and Proofs",
+    "url": "https://lean-lang.org/theorem_proving_in_lean4/Propositions-and-Proofs/",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "verification",
+    "title": "Lake: Lean 4 Build Tool and lakefile Guide",
+    "url": "https://lean4.dev/language/projects/lake",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "verification",
+    "title": "Expressions - Metaprogramming in Lean 4",
+    "url": "https://leanprover-community.github.io/lean4-metaprogramming-book/main/03_expressions.html",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "verification",
+    "title": "Syntax - Metaprogramming in Lean 4",
+    "url": "https://leanprover-community.github.io/lean4-metaprogramming-book/main/05_syntax.html",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "verification",
+    "title": "GitHub - velvetmonkey/hamiltonian-lean: Lean 4 Hamiltonian conservation identities and a constant-Jacobian conclusion under supplied chain rules, mixed-partial symmetry and a Jacobian evolution law. · GitHub",
+    "url": "https://github.com/velvetmonkey/hamiltonian-lean",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "verification",
+    "title": "hamiltonian-lean/paper.md at main · velvetmonkey/hamiltonian-lean · GitHub",
+    "url": "https://github.com/velvetmonkey/hamiltonian-lean/blob/main/paper.md",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "verification",
+    "title": "LeanConjecturer: Automatic Generation of Mathematical Conjectures for Theorem Proving",
+    "url": "https://arxiv.org/abs/2506.22005",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "verification",
+    "title": "Discovering New Theorems via LLMs with In-Context Proof Learning in Lean",
+    "url": "https://arxiv.org/abs/2509.14274",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "verification",
+    "title": "Discovering New Theorems via LLMs with In-Context Proof Learning in Lean",
+    "url": "https://www.alphaxiv.org/abs/2509.14274v1",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "verification",
+    "title": "ProofBridge: Auto-Formalization of Natural Language Proofs in Lean via Joint Embeddings",
+    "url": "https://arxiv.org/abs/2510.15681",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "verification",
+    "title": "LeanDojo: AI-Assisted Theorem Proving in Lean",
+    "url": "https://leandojo.org/leandojo",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "verification",
+    "title": "Olympiad-level formal mathematical reasoning with reinforcement learning",
+    "url": "https://www.nature.com/articles/s41586-025-09833-y",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "verification",
+    "title": "Combining data and theory for derivable scientific discovery with AI-Descartes",
+    "url": "https://www.nature.com/articles/s41467-023-37236-y",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "verification",
+    "title": "modelcontextprotocol/docs/docs/2026-07-28/learn/server-concepts.mdx at main · modelcontextprotocol/modelcontextprotocol · GitHub",
+    "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/blob/main/docs/docs/2026-07-28/learn/server-concepts.mdx",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "verification",
+    "title": "python-sdk/docs/whats-new.md at main · modelcontextprotocol/python-sdk · GitHub",
+    "url": "https://github.com/modelcontextprotocol/python-sdk/blob/main/docs/whats-new.md",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "verification",
+    "title": "MCP Python SDK - MCP Python SDK",
+    "url": "https://py.sdk.modelcontextprotocol.io/",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "verification",
+    "title": "Lean MCP by HyoAkira",
+    "url": "https://glama.ai/mcp/servers/HyoAkira/lean-mcp",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "verification",
+    "title": "Lean MCP repository listing",
+    "url": "https://glama.ai/mcp/servers/HyoAkira/lean-mcp/tree",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "software",
+    "title": "Just-in-time compilation — JAX  documentation",
+    "url": "https://docs.jax.dev/en/latest/201/jit.html",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "software",
+    "title": "Persistent compilation cache — JAX  documentation",
+    "url": "https://docs.jax.dev/en/latest/501/compilation-cache.html",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "software",
+    "title": "GPU performance tips — JAX  documentation",
+    "url": "https://docs.jax.dev/en/latest/gpu_performance_tips.html",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "software",
+    "title": "Installation — JAX  documentation",
+    "url": "https://docs.jax.dev/en/latest/installation.html",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "software",
+    "title": "Quickstart: How to think in JAX — JAX documentation",
+    "url": "https://docs.jax.dev/en/latest/quickstart.html",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "software",
+    "title": "GitHub - google/TensorNetwork: A library for easy and efficient manipulation of tensor networks. · GitHub",
+    "url": "https://github.com/google/TensorNetwork",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "software",
+    "title": "GitHub - google/TensorNetwork: A library for easy and efficient manipulation of tensor networks. · GitHub",
+    "url": "https://github.com/google/tensornetwork",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "software",
+    "title": "quimb 1.16.1.dev31+g289fe3d1e documentation",
+    "url": "https://quimb.readthedocs.io/en/main/",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "software",
+    "title": "4. Optimization - quimb 1.16.1.dev31+g289fe3d1e documentation",
+    "url": "https://quimb.readthedocs.io/en/main/tensor/tensor-optimization.html",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "software",
+    "title": "Specially calibrated instructions | IBM Quantum Documentation",
+    "url": "https://quantum.cloud.ibm.com/docs/en/ibm-quantum-compute/custom-calibration",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "software",
+    "title": "Execute dynamic circuits | IBM Quantum Documentation",
+    "url": "https://quantum.cloud.ibm.com/docs/en/ibm-quantum-compute/execute-dynamic-circuits",
+    "discussions": [
+      "DIII-D and D-LinOSS"
+    ]
+  },
+  {
+    "topic": "architectures",
+    "title": "QLAM: A Quantum Long-Attention Memory Approach to Long-Sequence Token Modeling",
+    "url": "https://arxiv.org/abs/2605.13833",
+    "discussions": [
+      "Integrating quantum architectures"
+    ]
+  },
+  {
+    "topic": "architectures",
+    "title": "Temporal processing of quantum states with hybrid quantum-classical reservoirs",
+    "url": "https://arxiv.org/abs/2606.21327",
+    "discussions": [
+      "Integrating quantum architectures"
+    ]
+  },
+  {
+    "topic": "architectures",
+    "title": "QLAM, version 1",
+    "url": "https://arxiv.org/html/2605.13833v1",
+    "discussions": [
+      "Integrating quantum architectures"
+    ]
+  },
+  {
+    "topic": "architectures",
+    "title": "Quantum State-Space Machines (manuscript)",
+    "url": "https://assets-eu.researchsquare.com/files/rs-8392476/v1_covered_a6561ad3-f03e-454d-a2c1-6312e1054b22.pdf",
+    "discussions": [
+      "Integrating quantum architectures"
+    ]
+  },
+  {
+    "topic": "architectures",
+    "title": "Quantum State-Space Machines (manuscript URL variant)",
+    "url": "https://assets-eu.researchsquare.com/files/rs-8392476/v1_covered_a6561ad3-f03e-454d-a2c1-6312e1054b22.pdf?c=1766164240",
+    "discussions": [
+      "Integrating quantum architectures"
+    ]
+  },
+  {
+    "topic": "architectures",
+    "title": "Overcoming the coherence time barrier in quantum machine learning on temporal data",
+    "url": "https://doi.org/10.1038/s41467-024-51162-7",
+    "discussions": [
+      "Integrating quantum architectures"
+    ]
+  },
+  {
+    "topic": "architectures",
+    "title": "Quantum reservoir computing in Jaynes-Cummings models",
+    "url": "https://doi.org/10.1103/ffd3-ytbt",
+    "discussions": [
+      "Integrating quantum architectures"
+    ]
+  },
+  {
+    "topic": "architectures",
+    "title": "Quantum reservoir computing in Jaynes-Cummings models",
+    "url": "https://journals.aps.org/prresearch/abstract/10.1103/ffd3-ytbt",
+    "discussions": [
+      "Integrating quantum architectures"
+    ]
+  },
+  {
+    "topic": "architectures",
+    "title": "Necessary and sufficient conditions on measurements of quantum channels",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7209144/",
+    "discussions": [
+      "Integrating quantum architectures"
+    ]
+  },
+  {
+    "topic": "architectures",
+    "title": "Overcoming the coherence time barrier in quantum machine learning on temporal data",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39214990/",
+    "discussions": [
+      "Integrating quantum architectures"
+    ]
+  },
+  {
+    "topic": "architectures",
+    "title": "Overcoming the coherence time barrier in quantum machine learning on temporal data",
+    "url": "https://www.nature.com/articles/s41467-024-51162-7",
+    "discussions": [
+      "Integrating quantum architectures"
+    ]
+  }
+]

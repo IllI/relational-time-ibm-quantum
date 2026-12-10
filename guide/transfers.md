@@ -19,4 +19,10 @@ flowchart TD
 
 **Report back.** Publish a sample envelope, signed receipt, independent verifier and timing breakdown. Test changed bytes, an incorrect recipient, an expired grant, a repeated authorization and an unavailable IBM worker. A service repo can split out when two implementations agree on the fixtures and measurements establish how much the receipt costs in time and resources.
 
-[Previous · Recover an exposure](recorder.md) · **[Next · Calibrate a photon detector](detector.md)** · [Program overview](../README.md)
+## What can carry over from the clock experiment
+
+The November run gives the service a concrete measurement to attach to a record. A joint decoder recovered a programmed bit at a chosen clock tick. A separate test measured entanglement. The recipient can later inspect the signed counts, circuit description, job reference and full file digest. The attachment stores ordinary bytes. Replaying its circuit later prepares a fresh quantum state. [Clock-message evidence](evidence.md#november-clock-message) · [History and memory](memory.md)
+
+Use two arms with the same ciphertext, issuer policy and verifier. In the service arm, compare **a signed receipt alone** with **the same signed receipt plus the IBM measurement record**. Record verification outcome, queue time, quantum execution time, total latency and bytes. In the physics arm, send a prepared phase label through controlled interference, then an optical bench, and count correct messages per launched trial. The transfer ID and circuit version tie the records together. [Transfer standards and four lattice manuscripts](sources/transfers.md) · [Optical experiment](optical-link.md)
+
+**[Next · Replay a JWST transit](stream.md)** · [Program overview](../README.md)

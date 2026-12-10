@@ -22,4 +22,6 @@ NASA gives approximately 1.4 terabytes per day for the Roman downlink. At the qu
 
 **Report back.** Deliver a replayable exposure, a ground decoder and a figure of stored bytes over time. Report the peak storage demand, time to first useful result, time to complete delivery and science errors. The proposed `telescope-telemetry-bench` repo can stand alone once another team can reproduce the round trip and its baseline.
 
-**[Next · Verify a transfer](transfers.md)** · [Program overview](../README.md)
+The JWST stream gives a small time-series companion to the Roman image test. Retain the original ordered rows, fit a transit to the recovered brightnesses, and include all headers and model bytes in the transfer size. [Observations and data releases](sources/observations.md) · [Model field guide](models.md)
+
+[Previous · Replay a JWST transit](stream.md) · **[Next · Calibrate a photon detector](detector.md)** · [Program overview](../README.md)

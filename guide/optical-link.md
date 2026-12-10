@@ -18,4 +18,6 @@ Imagine a telescope holding one member of an entangled pair while a receiving st
 
 A flight proposal would need to identify an astronomical measurement that benefits from sending its quantum state to another site. The comparison is a telescope that completes the measurement onboard and radios its answer. The deciding figures would be the science precision per observing hour and the number of verified transfers per pass, including unsuccessful attempts.
 
+For a first mission comparison, send the same compressed science product with a classical laser link. In the quantum arm, specify which modes or prepared labels enter the transmitter, which pairs reach each end, how often the receiver gets a valid message and which ordinary messages it must wait for. NASA’s deep-space laser link and the low-Earth-orbit entanglement experiments supply separate measurements for this accounting. [Optical communications references](sources/links.md) · [Model field guide](models.md)
+
 [Previous · Preserve light for measurement](coherent-sensing.md) · [How results report back](results.md) · [Program overview](../README.md)

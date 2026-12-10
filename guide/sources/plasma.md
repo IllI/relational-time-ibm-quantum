@@ -1,0 +1,19 @@
+# What can travel from plasma experiments
+
+A proposed plasma activity index based on the electric drift across a magnetic field or a Poisson bracket would need an independently specified analogue in astronomy. For a telescope, start with the measured elapsed time and use instrument flags for known interruptions. A DIII-D result supplies no calibration for JWST.
+
+## Sources and their role
+
+- DRBX supplies a drift-reduced plasma solver. Its simulated fields could test an observer against known dynamics. [Code Structure - DRBX](https://drbx.readthedocs.io/en/latest/code_structure/) · [Drift-Wave Turbulence - DRBX](https://drbx.readthedocs.io/en/latest/drift_wave_turbulence/) · [DRBX solver repository](https://github.com/uwplasma/drbx)
+
+- CGYRO and GKX describe gyrokinetic models with distinct inputs and approximations. Name the field the model observes. [CGYRO — GACODE 1.0 documentation](https://gafusion.github.io/doc/cgyro.html) · [Theory — GKX documentation](https://gkx.readthedocs.io/en/stable/theory.html)
+
+- Shear, interpolation and field-aligned coordinates affect sampling. Validate coordinate changes before attributing differences to learning. [Simulating background shear ﬂow in local gyrokinetic simulations](https://infoscience.epfl.ch/server/api/core/bitstreams/f163a1a9-2420-41a7-89c2-43366590cbbf/content) · [Field-Aligned Interpolation for Semi-Lagrangian Gyrokinetic Simulations](https://link.springer.com/article/10.1007/s10915-017-0509-5) · [Constructing field-aligned coordinate systems for gyrokinetic simulations of tokamaks in X-point geometries](https://www.cambridge.org/core/journals/journal-of-plasma-physics/article/constructing-fieldaligned-coordinate-systems-for-gyrokinetic-simulations-of-tokamaks-in-xpoint-geometries/EE845BD875F18DF3125D38A870FA6324)
+
+- Hamiltonian flow, positive transport and enstrophy address distinct properties. Test flow-derived activity as a feature while retaining elapsed time. [Hamiltonian flows and symplectic maps — Lagrangian Descriptors](https://champsproject.github.io/lagrangian_descriptors/content/chapter1_2.html) · [Positivity Preservation and Advection Algorithms with Applications to Edge Plasma Turbulence](https://epubs.siam.org/doi/10.1137/120888053) · [Enstrophy non-conservation and the forward cascade of energy in two-dimensional electrostatic magnetized plasma turbulence](https://www.cambridge.org/core/journals/journal-of-plasma-physics/article/enstrophy-nonconservation-and-the-forward-cascade-of-energy-in-twodimensional-electrostatic-magnetized-plasma-turbulence/F9BB2E368B03A898EB322D0E5134C098)
+
+- Plasma surrogates compare fields and long-run statistics with a solver. Their results motivate test design for a telescope observer. [Physics-Constrained Generative Adversarial Networks for 3D Turbulence](https://arxiv.org/abs/2212.00217) · [GKFieldFlow: A Spatio-Temporal Neural Surrogate for Nonlinear Gyrokinetic Turbulence](https://arxiv.org/abs/2601.02614) · [GyroSwin: 5D Surrogates for Gyrokinetic Plasma Turbulence Simulations](https://proceedings.neurips.cc/paper_files/paper/2025/hash/465b2ad312b00ce81ee7ff27488bf61d-Abstract-Conference.html) · [A generative artificial intelligence framework for long-time plasma turbulence simulations](https://www.osti.gov/pages/servlets/purl/2997724)
+
+- The DIII-D meeting record and journal validation study compare simulation with physical measurements. Use held-out observations for a telescope equivalent. [Validation of first-principles turbulence simulation in diverted negative triangularity on DIII-D](https://meetings-archive.aps.org/dpp/2025/pi03/2/) · [Validation of first-principles turbulence simulation in diverted negative triangularity plasmas on DIII-D](https://pubs.aip.org/aip/pop/article/33/10/103901/3406003/Validation-of-first-principles-turbulence)
+
+[Back to the program](../stream.md) · [All source collections](README.md)
