@@ -1,4 +1,4 @@
-# Bringing telescope observations home
+# Long Distance Charges May Apply
 
 **Start with a transfer someone else can verify.** Imagine two teams exchanging one telescope exposure. The receiver can check who signed for it, which bytes arrived and which observation they came from. Our first proposed service adds a signed receipt for a quantum processor measurement. The same file and receipt can travel through every later experiment. **[Explore trusted transfers and quantum receipts →](guide/transfers.md)**
 
@@ -20,7 +20,7 @@
 
 A classical oscillator remembers a trace of earlier brightness readings. A quantum state-space machine carries a register through a sequence. An attention model chooses which question to ask of that register. The field guide shows where these layers could work together and where the data becomes a classical record. **[Explore the model field guide →](guide/models.md)** · [History states and 3D quantum memory](guide/memory.md)
 
-## Long Distance Charges May Apply
+## From a file on the ground to a telescope in deep space
 
 ![Four stages of a proposed space telescope mission. A telescope senses a planet crossing its star, a quantum memory stores the signal, an onboard processor extracts a pattern, and an optical link carries the result to Earth.](guide/media/observatory.png)
 
