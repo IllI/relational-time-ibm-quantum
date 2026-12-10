@@ -20,9 +20,9 @@
 
 A classical oscillator remembers a trace of earlier brightness readings. A quantum state-space machine carries a register through a sequence. An attention model chooses which question to ask of that register. The field guide shows where these layers could work together and where the data becomes a classical record. **[Explore the model field guide →](guide/models.md)** · [History states and 3D quantum memory](guide/memory.md)
 
-## From a file on the ground to a telescope in deep space
+## Long Distance Charges May Apply
 
-![Concept illustration of light entering a telescope and an observation reaching Earth.](guide/media/observatory.png)
+![Four stages of a proposed space telescope mission. A telescope senses a planet crossing its star, a quantum memory stores the signal, an onboard processor extracts a pattern, and an optical link carries the result to Earth.](guide/media/observatory.png)
 
 | Stage | Program | First measurement or deliverable |
 | --- | --- | --- |
